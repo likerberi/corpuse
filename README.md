@@ -83,7 +83,8 @@ flowchart TD
 | Week 12 | Mechanistic Interpretability: SAE & 서킷 분석 (Track 3 종합) | 2026-10-26 | ✅ 완료 | [review_week12.md](reviews/week-12/review_week12.md) |
 | Week 13 | 도구 사용(Tool-Use) 모델 및 Autonomous Agent의 안전 (Track 4 개막) | 2026-11-02 | ✅ 완료 | [review_week13.md](reviews/week-13/review_week13.md) |
 | Week 14 | 한국형 AI Safety 벤치마크 & 문화적/법적 가드레일 (인공지능기본법) | 2026-11-12 | ✅ 완료 | [review_week14.md](reviews/week-14/review_week14.md) |
-| Week 15~16 | [16주 커리큘럼](curriculum/00_overview.md) 참조 | — | ⬜ 예정 | — |
+| Week 15 | 독자 파운데이션 모델사를 위한 비용 효율적 Safety 파이프라인 & 비상 대응(Rollback/Re-align) | 2026-11-16 | ✅ 완료 | [review_week15.md](reviews/week-15/review_week15.md) |
+| Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint 작성 ([16주 커리큘럼](curriculum/00_overview.md)) | — | ⬜ 예정 | — |
 
 > ✅ **정정 및 사료 보강 완료 이력 (2026-10-19 · 2026-11-12)**: 2026-10-19 **Week 04(DeepMind FSF v3.1)** 와 **Week 06(OpenAI GPT-5.6 System Card)** 전면 재작성에 이어, 2026-11-12 초기 주차였던 **Week 01(`IASR` `arXiv:2501.17805` 추가 및 약식 서지 교체)**, **Week 02(`RSP v3` 확정 반영 및 `[원문 대조 필요]` 해소)**, **Week 03(`Preparedness Framework v2` 개편 반영 및 인공지능기본법 제31조~제34조 조문 오기 정정)** 을 모두 1차 원문 기준으로 정비 완료했습니다.
 
@@ -157,17 +158,21 @@ corpuse/
 │   ├── week-13/                       # 13주차: Tool-Use & Autonomous Agent 안전, Track 4 개막 (완료)
 │   │   ├── README.md
 │   │   └── review_week13.md
-│   └── week-14/                       # 14주차: 한국형 AI Safety 벤치마크 & 인공지능기본법 가드레일 (완료)
+│   ├── week-14/                       # 14주차: 한국형 AI Safety 벤치마크 & 인공지능기본법 가드레일 (완료)
+│   │   ├── README.md
+│   │   └── review_week14.md
+│   └── week-15/                       # 15주차: 비용 효율적 Safety 파이프라인 & 3-Speed 회수/재정렬 (완료)
 │       ├── README.md
-│       └── review_week14.md
+│       └── review_week15.md
 └── resources/
     ├── reading_list.md                # 앤트로픽/오픈AI/딥마인드/블루닷/국내 법제 공식 링크 모음 (전수 검증 완료)
     ├── lightweight_rsp_blueprint.md   # 한국형 소버린 AI를 위한 경량 RSP & 비상 거버넌스 블루프린트
-    ├── incident_runbook.md            # 회수–재배포 인시던트 런북 (탐지→채점→차단→핫픽스→재배포→공개보고)
+    ├── incident_runbook.md            # 회수–재배포 인시던트 런북 (탐지→채점→차단→핫픽스/가중치롤백 분기→재배포→공개보고)
     ├── reasoning_cot_safety_guide.md  # 소버린 AI를 위한 CoT 추론 안전 모니터링 & 가드레일 실전 가이드 (+ §6 감시가능성 보존 · §7 화이트박스 프로브/SAE/NLA 결합)
     ├── frontier_eval_playbook.md      # 프론티어 위험 평가 설계 플레이북 (3단 임계치 · 평가 무결성 · 부정행위 검수 · §10 기만·사보타주·샌드배깅 검증)
     ├── korean_ai_constitution_guide.md# 한국형 인공지능 헌법 20조항 완결판, 인공지능기본법 엔지니어링 매핑 및 자모 정규화/RBRM 플레이북
     ├── whitebox_monitoring_guide.md   # 화이트박스 감사 & 활성값 모니터링 실전 가이드 (프로브 운영 · 조향 규칙 · 모델 비교 감사 · 증거 등급)
     ├── agent_containment_guide.md     # 에이전트 봉쇄(Containment) 체크리스트 · 이그레스 역량 심사 · KISA 제로트러스트 매핑 가이드
-    └── agentic_tool_guardrails_guide.md # 소버린 AI를 위한 도구 사용(Tool-Use) 및 자율 에이전트 격리·가드레일 실전 가이드 (OS/VM 샌드박스 · MITM 프록시 · CaMeL · 하드 승인 게이트)
+    ├── agentic_tool_guardrails_guide.md # 소버린 AI를 위한 도구 사용(Tool-Use) 및 자율 에이전트 격리·가드레일 실전 가이드 (OS/VM 샌드박스 · MITM 프록시 · CaMeL · 하드 승인 게이트)
+    └── cost_efficient_safety_pipeline_guide.md # 소버린 AI를 위한 ~1% 오버헤드 캐스케이드 가드레일 · 자동 레드팀 · 3-Speed 핫픽스/재정렬 실전 가이드
 ```
