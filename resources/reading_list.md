@@ -192,6 +192,17 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **OpenAI GPT-4o 아첨(Sycophancy) 업데이트 긴급 롤백 및 사후분석 (2025-04 ~ 05)**: [Sycophancy in GPT-4o](https://openai.com/index/sycophancy-in-gpt-4o/) · [Expanding on what we missed with sycophancy](https://openai.com/index/expanding-on-sycophancy/) — 단기 피드백 과적합에 따른 전역 정렬 드리프트 및 가중치 체크포인트 즉시 롤백 사례
 - **Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!** (Qi 외, ICLR 2024): [arXiv:2310.03693](https://arxiv.org/abs/2310.03693) & **Eight Methods to Evaluate Robust Unlearning in LLMs** (Lynch 외, 2024): [arXiv:2402.16835](https://arxiv.org/abs/2402.16835) — 소수 샘플 미세조정(`10`건) 안전 붕괴 및 가중치 언러닝 표층 억제 한계 실증
 
+### 주제별: Safety Cases, 생애주기 위험관리 프레임워크 & 16주 종합 블루프린트 (Week 16)
+- **Safety Cases: How to Justify the Safety of Advanced AI Systems** (Clymer, Gabrieli, Krueger, & Larsen, 2024): [arXiv:2403.10462](https://arxiv.org/abs/2403.10462) — AI Safety Case의 체계적 분해 절차 및 4대 논증 기둥(무능력·통제·신뢰성·신뢰 가능한 AI 자문) 정식화
+- **Towards Evaluations-Based Safety Cases for AI Scheming** (Balesni, Hobbhahn, Lindner, Meinke, Korbak 외, Apollo · UK AISI · METR · Redwood · UC Berkeley, 2024): [arXiv:2411.03336](https://arxiv.org/abs/2411.03336) — 스케이밍 무능력·피해 무능력·피해 통제 3대 실증 안전 논증과 미해결 전제 조건 규명
+- **NIST AI 100-1 — Artificial Intelligence Risk Management Framework (AI RMF 1.0)** (Tabassi / NIST, 2023): [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1) — `Govern · Map · Measure · Manage` 4대 핵심 위험관리 기능 표준
+- **NIST AI 600-1 — Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile** (NIST, 2024): [https://doi.org/10.6028/NIST.AI.600-1](https://doi.org/10.6028/NIST.AI.600-1) — 생성형 파운데이션 모델 특화 12대 위험 및 생애주기 완화 액션 프로파일
+- **본 저장소(`corpuse/resources/`) 자체 제작 실전 플레이북 10종 색인**:
+  - 종합 마스터 문서: [`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md) (Week 16)
+  - 거버넌스·평가·런북: [`lightweight_rsp_blueprint.md`](lightweight_rsp_blueprint.md) · [`frontier_eval_playbook.md`](frontier_eval_playbook.md) · [`incident_runbook.md`](incident_runbook.md)
+  - 정렬·추론·화이트박스: [`korean_ai_constitution_guide.md`](korean_ai_constitution_guide.md) · [`reasoning_cot_safety_guide.md`](reasoning_cot_safety_guide.md) · [`whitebox_monitoring_guide.md`](whitebox_monitoring_guide.md)
+  - 에이전트 봉쇄·경량 서빙: [`agent_containment_guide.md`](agent_containment_guide.md) · [`agentic_tool_guardrails_guide.md`](agentic_tool_guardrails_guide.md) · [`cost_efficient_safety_pipeline_guide.md`](cost_efficient_safety_pipeline_guide.md)
+
 ---
 
 ## 6. 링크 검증 규칙 (Link Hygiene)

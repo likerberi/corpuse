@@ -26,6 +26,10 @@ Track 4에서는 한국을 비롯한 **소버린 AI(Sovereign AI)** 및 독자 �
    - 사고 본질에 따른 즉시 분기: **특정 도메인 세이프가드 우회 시 가중치 무수정 분류기 핫스왑(`≥99%` 차단) + 하위 모델 강등 폴백(`Claude Fable 5`)** vs **전역 보상·성격 드리프트 시 블루-그린 직전 체크포인트 가중치 즉시 롤백(`GPT-4o` 아첨 사태)**.
    - 사후 가중치 재학습(`Speed 3`) 시 미세조정 안전 붕괴(`Qi et al., arXiv:2310.03693`) 방지를 위한 **`Safety Replay Mix`(`≥15~20%`) 의무화**, 온프레미스 폐쇄망 납품용 세이프가드 사이드카 분리 패키징, `Fable 5.1` 식 과차단 안전 마진 회수 루프 구축.
    - 상세 실전 가이드: [`resources/incident_runbook.md`](../resources/incident_runbook.md) · [`resources/cost_efficient_safety_pipeline_guide.md`](../resources/cost_efficient_safety_pipeline_guide.md) · [`resources/lightweight_rsp_blueprint.md`](../resources/lightweight_rsp_blueprint.md)
+5. **전 생애주기(`P0~P5`) Safety Case & 한국형 종합 Safety Blueprint 완결 (Synthesis — Week 16)**:
+   - 16주 4대 트랙 전체 결과를 **Safety Case 4대 논증(`Inability · Control · Trustworthiness · Oversight`, `arXiv:2403.10462` · `arXiv:2411.03336`)** 및 **`NIST AI RMF` × 대한민국 「인공지능기본법」** 원스톱 매핑 체계로 통합.
+   - 스타트업(`Tier A`)·중견 모델사(`Tier B`)·기간망 플래그십(`Tier C`) 규모별 리소스 예산표, 90일 단계별 구축 로드맵, 기업·연구소 **30대 배포 승인 마스터 체크리스트(`Gate A~F`)** 및 한국형 표준 시스템 카드 템플릿 확정.
+   - 최종 마스터 문서: [`resources/sovereign_ai_safety_blueprint.md`](../resources/sovereign_ai_safety_blueprint.md) 및 [Week 16 최종 리뷰](../reviews/week-16/review_week16.md)
 
 ---
 
@@ -48,11 +52,13 @@ flowchart TD
 
 ---
 
-## 🇰🇷 실전 배포 체크리스트 (Sovereign AI Blueprint)
+## 🇰🇷 실전 배포 체크리스트 요약 (Sovereign AI Blueprint)
 
-- [ ] **데이터셋 전처리**: 개인정보(주민번호, 전화번호, 계좌 등) 정규식 및 NER 기반 사전 비식별화 완료.
-- [ ] **헌법적 정렬**: 한국 사회 가치관 및 현행법을 반영한 Harmlessness Constitution 작성 및 RLAIF 반영 ([`korean_ai_constitution_guide.md`](../resources/korean_ai_constitution_guide.md)).
-- [ ] **입/출력 가드레일 & 선형 프로브**: 경량 분류기(Inference Classifier) 및 중간 레이어 선형 프로브 레이턴시 < 20ms 유지 ([`reasoning_cot_safety_guide.md`](../resources/reasoning_cot_safety_guide.md)).
-- [ ] **에이전트 환경 격리 & 결정론적 하드 게이트**: 심볼릭 링크 사전 해석(`realpath`), `read-write-no-delete` 마운트, 방어용 MITM 프록시, `Tier 2` 고위험 도구 현재 턴 일회용 암호화 승인 토큰 및 `CaMeL` 데이터 흐름 정책 적용 ([`agentic_tool_guardrails_guide.md`](../resources/agentic_tool_guardrails_guide.md)).
-- [ ] **시스템 카드 발행**: 모델 스펙, 잔여 한계점, 안전성 평가 수치를 담은 투명성 문서 공개 ([`frontier_eval_playbook.md`](../resources/frontier_eval_playbook.md)).
-- [ ] **인시던트 런북**: 이상 징후 감지 시 10분 내 특정 기능/도메인 차단 가능한 피처 플래그 운영 ([`incident_runbook.md`](../resources/incident_runbook.md)).
+> 📋 **30대 정량 합격선(Pass Criteria) 전체 마스터 체크리스트(`Gate A~F`) 및 표준 시스템 카드 템플릿**은 **[`resources/sovereign_ai_safety_blueprint.md` §5~§6](../resources/sovereign_ai_safety_blueprint.md)** 에 확정 수록되어 있습니다.
+
+- [x] **데이터셋 전처리 (`P0`)**: 개인정보(주민번호, 전화번호, 계좌 등) 정규식·NER 비식별화 및 평가 카나리아 `0%` 혼입 검증 ([`sovereign_ai_safety_blueprint.md`](../resources/sovereign_ai_safety_blueprint.md)).
+- [x] **헌법적 정렬 (`P1`)**: 한국 사회 가치관 및 현행법(AI기본법 제31~34조)을 반영한 20조항 헌법 수립 및 SL-CAI/RLAIF 반영 ([`korean_ai_constitution_guide.md`](../resources/korean_ai_constitution_guide.md)).
+- [x] **입/출력 캐스케이드 & 선형 프로브 (`P4`)**: Stage 0 자모/PII(`<2ms`) + Stage 1 은닉 선형 프로브(`<1ms`) + Stage 2 교환 분류기로 총 추론 오버헤드 `≤ 2%` 유지 ([`cost_efficient_safety_pipeline_guide.md`](../resources/cost_efficient_safety_pipeline_guide.md) · [`reasoning_cot_safety_guide.md`](../resources/reasoning_cot_safety_guide.md)).
+- [x] **에이전트 환경 격리 & 결정론적 하드 게이트 (`P4`)**: 심볼릭 링크 사전 해석(`realpath`), `read-write-no-delete` 마운트, 방어용 MITM 프록시, `Tier 2` 고위험 도구 현재 턴 일회용 암호화 승인 토큰 및 `CaMeL` 데이터 흐름 정책 적용 ([`agentic_tool_guardrails_guide.md`](../resources/agentic_tool_guardrails_guide.md) · [`agent_containment_guide.md`](../resources/agent_containment_guide.md)).
+- [x] **시스템 카드 & Safety Case 발행 (`P3`)**: 모델 스펙, `Ko-Safety` 차단·과차단 쌍 지표, 잔여 한계점을 담은 투명성 문서 공개 및 3자 서명 보관 ([`frontier_eval_playbook.md`](../resources/frontier_eval_playbook.md) · [`sovereign_ai_safety_blueprint.md`](../resources/sovereign_ai_safety_blueprint.md)).
+- [x] **3-Speed 인시던트 런북 & 폐쇄망 사이드카 (`P5`)**: 전역 드리프트 `T+1h` 가중치 롤백, 도메인 우회 `T+24h` 분류기 핫스왑(`<50MB` 사이드카), 사후 `Safety Replay Mix ≥ 15~20%` 재정렬 운영 ([`incident_runbook.md`](../resources/incident_runbook.md)).
