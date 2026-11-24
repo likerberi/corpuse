@@ -1,8 +1,8 @@
 # 소버린 AI를 위한 비용 효율적 Safety 파이프라인 & 자동 레드팀·핫픽스 아키텍처 실전 가이드
 
-> **Track 4 실전 플레이북 (Week 15 연계)**  
-> **기반 사료**: Cunningham, Wei 외 *Constitutional Classifiers++* ([arXiv:2601.04603](https://arxiv.org/abs/2601.04603)) · Sharma 외 *Constitutional Classifiers* ([arXiv:2501.18837](https://arxiv.org/abs/2501.18837)) · Guan 외 *Deliberative Alignment* ([arXiv:2412.16339](https://arxiv.org/abs/2412.16339)) · *Llama Guard* / *3-1B-INT4* ([arXiv:2312.06674](https://arxiv.org/abs/2312.06674), [arXiv:2411.17713](https://arxiv.org/abs/2411.17713)) · *ShieldGemma 1 & 2* ([arXiv:2407.21772](https://arxiv.org/abs/2407.21772), [arXiv:2504.01081](https://arxiv.org/abs/2504.01081)) · *NeMo Guardrails* & *AEGIS* ([arXiv:2310.10501](https://arxiv.org/abs/2310.10501), [arXiv:2404.05993](https://arxiv.org/abs/2404.05993)) · *HarmBench* ([arXiv:2402.04249](https://arxiv.org/abs/2402.04249)) · *Rainbow Teaming* ([arXiv:2402.16822](https://arxiv.org/abs/2402.16822)) · *garak* ([arXiv:2406.11036](https://arxiv.org/abs/2406.11036)) · *PyRIT* ([arXiv:2410.02828](https://arxiv.org/abs/2410.02828)) · Qi 외 ([arXiv:2310.03693](https://arxiv.org/abs/2310.03693)) · Lynch 외 ([arXiv:2402.16835](https://arxiv.org/abs/2402.16835))  
-> **연계 문서**: [Week 15 리뷰](../reviews/week-15/review_week15.md) · [회수–재배포 인시던트 런북](incident_runbook.md) · [화이트박스 활성값 모니터링 가이드](whitebox_monitoring_guide.md) · [한국형 AI 헌법 & 법제 가이드](korean_ai_constitution_guide.md) · [경량 RSP 블루프린트](lightweight_rsp_blueprint.md)
+> **Track 4 · Track 5 실전 플레이북 (Week 15 · Week 17 연계)**  
+> **기반 사료**: Cunningham, Wei 외 *Constitutional Classifiers++* ([arXiv:2601.04603](https://arxiv.org/abs/2601.04603)) · Sharma 외 *Constitutional Classifiers* ([arXiv:2501.18837](https://arxiv.org/abs/2501.18837)) · Guan 외 *Deliberative Alignment* ([arXiv:2412.16339](https://arxiv.org/abs/2412.16339)) · *Llama Guard* / *3-1B-INT4* ([arXiv:2312.06674](https://arxiv.org/abs/2312.06674), [arXiv:2411.17713](https://arxiv.org/abs/2411.17713)) · *ShieldGemma 1 & 2* ([arXiv:2407.21772](https://arxiv.org/abs/2407.21772), [arXiv:2504.01081](https://arxiv.org/abs/2504.01081)) · *NeMo Guardrails* & *AEGIS* ([arXiv:2310.10501](https://arxiv.org/abs/2310.10501), [arXiv:2404.05993](https://arxiv.org/abs/2404.05993)) · *HarmBench* ([arXiv:2402.04249](https://arxiv.org/abs/2402.04249)) · *Rainbow Teaming* ([arXiv:2402.16822](https://arxiv.org/abs/2402.16822)) · *garak* ([arXiv:2406.11036](https://arxiv.org/abs/2406.11036)) · *PyRIT* ([arXiv:2410.02828](https://arxiv.org/abs/2410.02828)) · Qi 외 ([arXiv:2310.03693](https://arxiv.org/abs/2310.03693)) · Lynch 외 ([arXiv:2402.16835](https://arxiv.org/abs/2402.16835)) · `Claude Opus 5.5 System Card` (§5.2 폴백 보안 분석) · `Gemini 4 Hydrogen Safety Report` (2026-11)  
+> **연계 문서**: [Week 15 리뷰](../reviews/week-15/review_week15.md) · [Week 17 리뷰](../reviews/week-17/review_week17.md) · [회수–재배포 인시던트 런북](incident_runbook.md) · [화이트박스 활성값 모니터링 가이드](whitebox_monitoring_guide.md) · [한국형 AI 헌법 & 법제 가이드](korean_ai_constitution_guide.md) · [경량 RSP 블루프린트](lightweight_rsp_blueprint.md)
 
 ---
 
@@ -83,6 +83,17 @@ async def generate_with_safety_cascade(request, main_engine, linear_probe, stage
                 hold_buffer.clear()
                 paused_for_review = False
 ```
+
+### 1.2 강등 폴백(`Downgrade Fallback`) 운용 시 '하위 모델 취약성 역전' 방어 규칙 (Week 17 실증 보강)
+
+위 레퍼런스 코드처럼 Stage 2 분류기가 위험을 감지했을 때 하위 모델(`fallback_engine`)로 트래픽을 넘기는 전략은 사용자 경험 단절을 막아주지만, 2026년 하반기 1차 시스템 카드 두 건은 **폴백 모델 자체가 공격 통로가 되는 치명적 역설**을 실증했습니다([Week 17 리뷰 §2.1~§2.3](../reviews/week-17/review_week17.md)):
+- **`Claude Opus 5.5 System Card` (§5.2, p.84–86)**: 사이버 분류기가 발동해 전체 롤아웃의 `18%`(코딩 시나리오의 **`46%`**)가 구형 `Claude Opus 4.8`로 강등 폴백되었을 때, 구형 모델의 낮은 인젝션 내성 때문에 `Fable 5.1`의 적응형 코딩 IPI 공격 성공률이 `12.80%`까지 상승했습니다(이후 `Opus 4.8`에 최신 PI 세이프가드를 역이식하여 `8.70%`로 완화).
+- **`GPT-6 Luna` Gray Swan IPI (`28.7%` 돌파)**: 보급형 경량 모델이 플래그십보다 간접 프롬프트 인젝션과 파일 덮어쓰기에 훨씬 취약한 상태에서 폴백이나 일선 에이전트 워커를 맡으면, 공격자가 의도적으로 경미한 트리거 단어를 섞어 하위 모델 강등을 유도하는 **다운그레이드 공격(Classifier-Triggered Downgrade Attack)** 이 성립합니다.
+
+따라서 소버린 AI 서빙 스택에서 `fallback_engine` 및 멀티모델 경량 실행기(`Gemini 4 Hydrogen` 포지션)를 운영할 때는 다음 3원칙을 강제해야 합니다.
+1. **세이프가드 동등성(Lineup-Wide Safeguard Parity)**: 폴백 모델과 경량 워커 모델에도 플래그십과 **완전히 동일한 실시간 세이프가드 파이프라인(Stage 0/1/2 + 에이전트 인바운드 프로브/아웃바운드 `Auto Mode`)** 을 그대로 유지하십시오(`Gemini 4 Hydrogen`의 Gray Swan IPI `0.0%` 달성 핵심 원리).
+2. **폴백 시 도구 호출 권한 자동 박탈(`Read-Only / Text-Only Downgrade`)**: 에이전트 세션 도중 Stage 2 위험 플래그로 인해 `fallback_engine`으로 강등된 턴에서는 **외부 쓰기·통신·셸 실행 도구를 즉시 비활성화(Strip Tools)** 하고 안전한 텍스트 설명이나 사용자 재확인만 반환하게 하십시오.
+3. **구세대 미패치 체크포인트 폴백 금지**: 신규 플래그십 출시 시 출처 분리(`Instruction Provenance`) 및 안전 정렬이 갱신되었다면, 폴백 대상 경량 모델 역시 같은 세대의 안전 데이터로 증류·보정된 체크포인트로 동시 교체하십시오.
 
 ---
 

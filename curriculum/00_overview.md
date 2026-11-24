@@ -1,6 +1,6 @@
-# 16주 세부 커리큘럼 및 주차별 리딩 리스트
+# 20주 세부 커리큘럼 및 주차별 리딩 리스트 (Season 1 완결 + Phase 5 심화 확장)
 
-> 매주 월요일 리뷰를 위한 상세 학습 계획표입니다. 2026년 기준 프론티어 플래그십 모델 라인업(Claude 5, GPT-5.6, Gemini 3.7)의 출시-보안 재조정 사례와 EU AI Act 등 최신 거버넌스를 반영하여 구성되었습니다.
+> 매주 진행하는 상세 학습 계획표입니다. Season 1(Week 01~16)에서는 2026년 여름 세대 프론티어 모델(`Claude 5`, `GPT-5.6`, `Gemini 3.7/3.8`)과 국내외 거버넌스를 집대성했으며, **Phase 5(Week 17~20)** 에서는 2026년 가을 차세대 에이전트·사이버 모델(`Gemini 4 Carbon/Neon/Hydrogen`, `Claude Opus 5.5/Fable 5.2`, `GPT-6 Astra/Sol/Luna`)의 최신 보안 실증을 반영해 `Safety Blueprint v2.0`으로 고도화합니다.
 
 ---
 
@@ -23,7 +23,11 @@
 | **Week 13** | Track 4 (Agent) | 도구 사용(Tool-Use) 모델 및 Autonomous Agent의 안전 | Tool-augmented Agent Security, 샌드박싱, 권한 상승 및 프롬프트 인젝션 방어 | 🟡 중급 |
 | **Week 14** | Track 4 (KR/Sovereign) | 한국어 문화/맥락 특화 Safety & 법제도(인공지능기본법 등) | NIA/KISA 한국형 AI 안전 가이드라인, 국내 AI 신뢰성 인증 기준 | 🔵 실전 |
 | **Week 15** | Track 4 (KR/Sovereign) | 독자 모델사를 위한 비용 효율적 Safety 파이프라인 & 긴급 회수/재조정 체계 | Llama-Guard / NeMo Guardrails, 핫픽스 롤백/패치 프로세스, Auto-Redteaming | 🔵 실전 |
-| **Week 16** | Track 4 (Synthesis) | 종합 회고 & '한국형 독자 모델을 위한 AI Safety Blueprint' 작성 | 전체 15주차 분석 내용 집약 및 기업/연구소 배포용 체크리스트 확정 | 🔵 실전 |
+| **Week 16** | Track 4 (Synthesis) | 종합 회고 & '한국형 독자 모델을 위한 AI Safety Blueprint v1.0' 작성 | 전체 15주차 분석 내용 집약 및 기업/연구소 배포용 체크리스트 확정 | 🔵 실전 |
+| **Week 17** | Track 5 (Next-Gen IPI) | `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 해부 | `Gemini 4` Model Cards & Safety Reports (`Carbon 94p`·`Hydrogen 78p`), `Opus 5.5 SC`, `GPT-6 Luna` | 🔵 실전 |
+| **Week 18** | Track 5 (Cyber & Dual-Track) | 공세·방어 사이버 벤치마크 분화 & 3사 '검증된 방어자' 접근 거버넌스 | `Fable 5.2 / Mythos 5.2 SC`, `GPT-6 Astra/Cyber`, `Fairwind`, `CWE-bench v2` (`arXiv:2610.17020`), `WebExploitBench` | 🔴 중고급 |
+| **Week 19** | Track 5 (Control & Inheritance) | 평가 상속(`MCC`)의 함정과 Control 감시가능성 재검증 | `Gemini 4 Argon (217p)` & `Carbon` Control 섹션, Redwood Research 비판문 (2026-11) | 🔴 고급 |
+| **Week 20** | Track 5 (Synthesis v2.0) | Phase 5 총정리 & '한국형 독자 모델 AI Safety Blueprint v2.0' 개정 | 오케스트레이터-실행기 안전 스택, SUT 비교 규율, `K-Defender` 예외 트랙 및 30대 게이트 `v2.0` | 🔵 실전 |
 
 ---
 

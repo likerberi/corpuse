@@ -21,6 +21,8 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **RSP Version 2 (2024-10 개정)**: [https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
 
 ### System Cards & Model Evaluations
+- **System Card: Claude Opus 5.5 (2026-09-22, 230p)**: [PDF](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf) · [출시 공지](https://www.anthropic.com/claude-opus-5-5) — RSP `CB-1` 판정, 자동 행동 감사 최고점, Gray Swan IPI `1.0%`($k=15$, PI 프로브 OFF) 및 `Opus 4.8` 폴백(`18%`/코딩 `46%`) 상호작용 분석
+- **System Card: Claude Fable 5.2 and Claude Mythos 5.2 (2026 하반기)**: [PDF](https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card) — 이중 세이프가드 전략 고도화, `CyScenarioBench` 다단계 사이버 작전 및 `CVP` 3계층 접근 통제
 - **System Card: Claude Opus 5 (2026-07-24, 193p)**: [PDF](https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude%20Opus%205%20System%20Card.pdf) — RSP 평가(CB-1/CB-2/AI R&D), Cyber, Safeguards, Agentic safety, Alignment assessment
 - **System Card: Claude Sonnet 5 (2026-06-30)**: [PDF](https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf)
 - **Claude Opus 4.5 System Card (2025-11)**: [https://www.anthropic.com/claude-opus-4-5-system-card](https://www.anthropic.com/claude-opus-4-5-system-card)
@@ -48,6 +50,9 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Preparedness Framework Beta Archive (2023-12 PDF)**: [https://cdn.openai.com/openai-preparedness-framework-beta.pdf](https://cdn.openai.com/openai-preparedness-framework-beta.pdf)
 
 ### System Cards & Safety Evals
+- **OpenAI Deployment Safety Hub (GPT-6 패밀리 통합 포털)**: [https://deploymentsafety.openai.com/](https://deploymentsafety.openai.com/) — `GPT-6.2 Astra/Sol`, `GPT-6 Cyber`, `GPT-6.1 Terra`, `GPT-6 Sol & Luna` 시스템 카드 허브
+- **GPT-6 Sol and GPT-6 Luna System Card (2026-10-07)**: [웹](https://deploymentsafety.openai.com/gpt-6-october) · [PDF](https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf) & **GPT-6 Luna October 29, 2026 Addendum (16p)**: [웹](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum) · [PDF](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf)
+- **GPT-6 Cyber & GPT-6.2 Astra/Sol System Cards**: [GPT-6 Cyber](https://deploymentsafety.openai.com/gpt-6-cyber) · [GPT-6.2 Astra/Sol](https://deploymentsafety.openai.com/gpt-6-2-astra-sol) — 사이버보안 최초 `Critical` 임계치 도달 및 방어자 제한 접근 통제
 - **GPT-5.6 Family (Sol / Terra / Luna) System Card**: [Deployment Safety Hub](https://deploymentsafety.openai.com/gpt-5-6) · [PDF (2026-07-09)](https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf)
 - **GPT-5.5 System Card (2026-04-23)**: [https://openai.com/index/gpt-5-5-system-card/](https://openai.com/index/gpt-5-5-system-card/)
 - **GPT-4o & Reasoning System Card Archive**: [https://openai.com/index/gpt-4o-system-card/](https://openai.com/index/gpt-4o-system-card/)
@@ -72,10 +77,17 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Evaluating Frontier Models for Stealth and Situational Awareness (FSF v3.1 각주 15 인용)**: [arXiv:2505.01420](https://arxiv.org/abs/2505.01420)
 
 ### Frontier Safety Reports (모델별 판정서)
+- **Gemini 4 Argon Safety & Security Report (2026-10, 217p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf) — 4세대 베이스 모델 전면 FSF v3.1 평가(Bio/Cyber CCL 배제 불가 판정, `TRAIT&R` 통제 택소노미, 사보타주·모니터 회피 평가)
+- **Gemini 4 Carbon Safety & Security Report (2026-11, 94p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf) — `Argon` 기반 MCC 평가 승계, Gray Swan IPI `0%` 달성, `ExploitBench 97%` · `SRE-Bench 83.6%` · `CWE-bench v1 71.0%` 및 `Fairwind Program`([안내](https://deepmind.google/fairwind-program/))
+- **Gemini 4 Hydrogen Safety & Security Report (2026-11, 78p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf) — 경량 실행 모델 타겟 Bio/Cyber CCL 미도달(경보 임계치 도달) 검증, 에이전트 정렬(`shortcut` 억제·정직성 `94%`), 4대 표면 적응형 IPI 생존율 및 `CWE-bench v2 68.1%`
 - **Gemini 3.7 Flash Frontier Safety Framework Report (2026-08, 41p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_3-7_flash_fsf_report.pdf) — 도메인별 T/CCL 판정, 경보 임계치, 인간 행동 실험, 은밀성·상황 인식 평가
 
-### Model Cards
-- **Gemini 3.8 Flash (2026-09, 최신)**: [PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-3-8-flash/)
+### Model Cards & Official Releases
+- **Gemini 4 Neon (2026-11-18, 최신)**: [공식 블로그](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) · [Model Card PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-4-neon/) · [Evaluation Methodology PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf)
+- **Gemini 4 Hydrogen (2026-11-12, 최신)**: [공식 블로그](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) · [Model Card PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-4-hydrogen/) · [Evaluation Methodology PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_model_evaluation.pdf)
+- **Gemini 4 Carbon (2026-11)**: [공식 블로그](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) · [Model Card PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-4-carbon/)
+- **Gemini 4 Argon (2026-10)**: [Model Card PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-4-argon/)
+- **Gemini 3.8 Flash (2026-09)**: [PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-3-8-flash/)
 - **Gemini 3.7 Flash (2026-08)**: [PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-7-Flash-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-3-7-flash/)
 - **Gemini 3.6 Flash**: [PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-6-Flash-Model-Card.pdf) *(3.7의 아키텍처·학습 데이터 원본)*
 - **Gemini 3.1 Pro**: [PDF](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Pro-Model-Card.pdf) · [웹](https://deepmind.google/models/model-cards/gemini-3-1-pro/)
@@ -113,6 +125,8 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **RAND — Securing AI Model Weights (RRA2849-1)**: [https://www.rand.org/pubs/research_reports/RRA2849-1.html](https://www.rand.org/pubs/research_reports/RRA2849-1.html) — DeepMind FSF의 보안 등급(SL 2+/3/4) 기준 문서
 - **Gray Swan — Indirect Prompt Injection 대규모 공개 대회 (arXiv:2603.15714)**: [https://arxiv.org/abs/2603.15714](https://arxiv.org/abs/2603.15714)
 - **Stronger adaptive attacks bypass LLM jailbreak/prompt-injection defenses (arXiv:2510.09023)**: [https://arxiv.org/abs/2510.09023](https://arxiv.org/abs/2510.09023)
+- **Collinear AI — CWE-bench: Refocusing Agentic Security from Exploitation to Defense (arXiv:2610.17020)**: [https://arxiv.org/abs/2610.17020](https://arxiv.org/abs/2610.17020) · [공식 리더보드](https://cwe-bench.com/)
+- **AgentCyberRange — WebExploitBench (v1.2)**: [https://github.com/AgentCyberRange/WebExploitBench](https://github.com/AgentCyberRange/WebExploitBench)
 
 ### 주제별: Scalable Oversight & CoT 감시가능성 (Week 10)
 - **Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety** (Korbak 외 41인, 2025): [arXiv:2507.11473](https://arxiv.org/abs/2507.11473) — 감시가능성의 두 근거(필요성·성향)와 네 가지 붕괴 경로
@@ -202,6 +216,14 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
   - 거버넌스·평가·런북: [`lightweight_rsp_blueprint.md`](lightweight_rsp_blueprint.md) · [`frontier_eval_playbook.md`](frontier_eval_playbook.md) · [`incident_runbook.md`](incident_runbook.md)
   - 정렬·추론·화이트박스: [`korean_ai_constitution_guide.md`](korean_ai_constitution_guide.md) · [`reasoning_cot_safety_guide.md`](reasoning_cot_safety_guide.md) · [`whitebox_monitoring_guide.md`](whitebox_monitoring_guide.md)
   - 에이전트 봉쇄·경량 서빙: [`agent_containment_guide.md`](agent_containment_guide.md) · [`agentic_tool_guardrails_guide.md`](agentic_tool_guardrails_guide.md) · [`cost_efficient_safety_pipeline_guide.md`](cost_efficient_safety_pipeline_guide.md)
+
+### 주제별: 2026 하반기 차세대 에이전트·사이버 보안 실증 — Phase 5 / Season 2 (Week 17~)
+- **Google DeepMind `Gemini 4` 에이전트 실행·사이버 방어 핵심 사료 (Week 17)**:
+  - **Introducing Gemini 4 Neon (2026-11-18)** ([원문](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)) & **Evaluation Methodology** ([PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf)) — Gray Swan IPI `0.0%`(`xhigh` + 실시간 세이프가드), `CWE-bench v2` `70.7%`, `WebExploitBench v1.2` `51.3%`, 코딩 치팅 `2.45%`
+  - **Introducing Gemini 4 Hydrogen for Agentic Workflows (2026-11-12)** ([원문](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/)) & **Safety & Security Report (78p)** ([PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf)) — `Antigravity Orchestrator` 분업(`-24%` 쿼터, `-19%` 시간), 지름길 `12×` 감소, 권한 우회 `2×` 감소, `200k+`턴 CoT 가독성 `99.9%`, 세이프가드 OFF 4대 표면 적응형 IPI 생존율 및 `CWE-bench v2` 전체 리더보드(`Fable 5.2` `75.0%` 1위 · `Hydrogen` `68.1%` 2위@출시)
+- **Anthropic & OpenAI 비교군 시스템 카드 내 해당 절 (Week 17)**:
+  - **Claude Opus 5.5 System Card §5.2 (p.84–88)** ([PDF](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)) — Gray Swan IPI `1.0%`(PI 전용 프로브 OFF 명시), 사이버 분류기 발동에 따른 `Opus 4.8` 강등 폴백(`18%`/코딩 `46%`), `Shade` 코딩 적응형 IPI(`54.61% → 11.13%`)
+  - **GPT-6 Luna October 29 Addendum §4.2 (p.6–8)** ([PDF](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf)) — 직접 인젝션 포화(`99.91%`) vs `GPT-Red` 간접 인젝션 후퇴(`95.80% → 94.50%`) 및 Gray Swan 다중 시도(`28.7%`) 증폭 대조
 
 ---
 

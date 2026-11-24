@@ -17,18 +17,19 @@
 
 ---
 
-## 📚 4대 분석 갈래 (Tracks)
+## 📚 5대 분석 갈래 (Tracks)
 
 | 트랙 | 갈래명 | 주요 학습/분석 대상 | 난이도 |
 | :--- | :--- | :--- | :--- |
 | **Track 1** | **RSP & Frontier Governance** | Anthropic RSP (ASL-2/3/4), OpenAI Preparedness Framework, DeepMind Frontier Safety Framework, EU AI Act 컴플라이언스 | 🟢 입문~중급 |
 | **Track 2** | **System Cards & Frontier Evals** | Claude 5 (Opus/Sonnet/Fable) & GPT-5.6 (Sol/Terra/Luna) & Gemini 3.7 Flash 시스템 카드, 자율 에이전트 위험 평가, METR/AISI 표준 | 🟡 중급 |
 | **Track 3** | **Technical Alignment & Interpretability** | 추론 연쇄(Thinking/CoT) 얼라인먼트, Constitutional AI, Sleeper Agents, Weak-to-Strong Generalization, SAEs (기계론적 해석가능성) | 🔴 중급~고급 |
-| **Track 4** | **Sovereign AI & Practical Application** | 한국어 문화/법제도 가드레일, 모델 회수/재조정 대응 프로세스, 중소/독자 파운데이션 모델 경량 안전 파이프라인 | 🔵 실전 응용 |
+| **Track 4** | **Sovereign AI & Practical Application** | 한국어 문화/법제도 가드레일, 모델 회수/재조정 대응 프로세스, 중소/독자 파운데이션 모델 경량 안전 파이프라인 (`Blueprint v1.0`) | 🔵 실전 응용 |
+| **Track 5** | **Next-Gen Agentic & Cyber Security (Season 2)** | `Gemini 4 (Carbon/Neon/Hydrogen)` · `Claude Opus 5.5/Fable 5.2` · `GPT-6` 에이전트 IPI `0.0%` 해부, 공세/방어 사이버 벤치마크, 평가 상속 한계 및 `Blueprint v2.0` | 🔴🔵 심화 실전 |
 
 ---
 
-## 🗓️ 16주 종합 커리큘럼 (매주 월요일 리뷰)
+## 🗓️ 20주 종합 커리큘럼 (Season 1 16주 완결 + Phase 5 4주 심화 확장)
 
 ```mermaid
 flowchart TD
@@ -53,14 +54,21 @@ flowchart TD
         W12["Week 12: Mechanistic Interpretability & SAEs (내부 표상 분석)"]
     end
 
-    subgraph Phase4["[13-16주] 에이전트 안전 & 한국형 소버린 AI 실전 적용"]
+    subgraph Phase4["[13-16주] 에이전트 안전 & 한국형 소버린 AI 실전 적용 (Season 1 완결)"]
         W13["Week 13: Tool Use & Autonomous Agent Guardrails"]
         W14["Week 14: 한국형 AI Safety 벤치마크 & 문화적/법적 가드레일 (인공지능기본법)"]
         W15["Week 15: 독자 파운데이션 모델사를 위한 비용 효율적 Safety 파이프라인 & 비상 대응(Rollback/Re-align)"]
-        W16["Week 16: 총정리 & 한국형 파운데이션 모델 Safety Blueprint 작성"]
+        W16["Week 16: 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 작성"]
     end
 
-    Phase1 --> Phase2 --> Phase3 --> Phase4
+    subgraph Phase5["[17-20주] 2026 하반기 차세대 에이전트·사이버 보안 실증 (Season 2)"]
+        W17["Week 17: Gemini 4 Neon·Hydrogen 경량 실행기 설계 & Gray Swan IPI 0.0% 공학적 해부"]
+        W18["Week 18: 공세·방어 사이버 벤치마크 분화 & 검증된 방어자(Fairwind·CVP·Daybreak) 거버넌스"]
+        W19["Week 19: 선행 평가 상속(MCC)의 함정 & Control 감시가능성 논쟁 재검증"]
+        W20["Week 20: Phase 5 종합 & 한국형 파운데이션 모델 Safety Blueprint v2.0 확정"]
+    end
+
+    Phase1 --> Phase2 --> Phase3 --> Phase4 --> Phase5
 ```
 
 ---
@@ -84,9 +92,13 @@ flowchart TD
 | Week 13 | 도구 사용(Tool-Use) 모델 및 Autonomous Agent의 안전 (Track 4 개막) | 2026-11-02 | ✅ 완료 | [review_week13.md](reviews/week-13/review_week13.md) |
 | Week 14 | 한국형 AI Safety 벤치마크 & 문화적/법적 가드레일 (인공지능기본법) | 2026-11-12 | ✅ 완료 | [review_week14.md](reviews/week-14/review_week14.md) |
 | Week 15 | 독자 파운데이션 모델사를 위한 비용 효율적 Safety 파이프라인 & 비상 대응(Rollback/Re-align) | 2026-11-16 | ✅ 완료 | [review_week15.md](reviews/week-15/review_week15.md) |
-| Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint 작성 (Safety Case · 30대 출시 체크리스트 확정) | 2026-11-23 | ✅ 완료 | [review_week16.md](reviews/week-16/review_week16.md) |
+| Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 작성 (Safety Case · 30대 출시 체크리스트 확정) | 2026-11-23 | ✅ 완료 | [review_week16.md](reviews/week-16/review_week16.md) |
+| Week 17 | **[Phase 5 개막]** `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 공학적 해부 (`Opus 5.5`·`Fable 5.2`·`GPT-6 Luna` 원문 교차 검증) | 2026-11-24 | ✅ 완료 | [review_week17.md](reviews/week-17/review_week17.md) |
+| Week 18 | 공세·방어 사이버 벤치마크 분화(`CWE-bench v2`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 거버넌스 | 예정 | ⏳ 예정 | — |
+| Week 19 | 선행 평가 상속(`MCC`)의 실전 한계와 Control 감시가능성 논쟁 (`Gemini 4 Argon→Carbon→Neon` & Redwood 비판) | 예정 | ⏳ 예정 | — |
+| Week 20 | Phase 5 총정리 & 한국형 파운데이션 모델 Safety Blueprint `v2.0` 확정 (오케스트레이터-실행기 안전 스택 & `K-Defender` 트랙) | 예정 | ⏳ 예정 | — |
 
-> 🏁 **16주 전체 커리큘럼 완결 (2026-08-18 ~ 2026-11-23)**: Track 1(RSP·거버넌스) → Track 2(2026 3대 플래그십 시스템 카드·제3자 평가) → Track 3(헌법 정렬·CoT 감시가능성·기만·화이트박스 해석가능성) → Track 4(에이전트 봉쇄·인공지능기본법·`≤2%` 캐스케이드·3-Speed 복구) 전 과정의 1차 사료 검증을 완료하고, 최종 마스터 문서인 **[`resources/sovereign_ai_safety_blueprint.md`](resources/sovereign_ai_safety_blueprint.md)** 로 집대성했습니다.
+> 🏁 **Season 1 (16주) 완결 및 Phase 5 (Week 17~20, Season 2) 개막 (2026-11-24~)**: Track 1~4 전 과정 완결본인 **[`resources/sovereign_ai_safety_blueprint.md`](resources/sovereign_ai_safety_blueprint.md) (`v1.0`)** 위에, 2026년 가을 출시된 차세대 프론티어 모델군(`Gemini 4 Carbon/Neon/Hydrogen`, `Claude Opus 5.5 / Fable 5.2`, `GPT-6 Astra/Sol/Luna`)의 에이전트·사이버 보안 실증과 통제 평가 논쟁을 4주간 추가 검증하여 `Blueprint v2.0`으로 고도화합니다.
 >
 > ✅ **정정 및 사료 보강 완료 이력 (2026-10-19 · 2026-11-12)**: 2026-10-19 **Week 04(DeepMind FSF v3.1)** 와 **Week 06(OpenAI GPT-5.6 System Card)** 전면 재작성에 이어, 2026-11-12 초기 주차였던 **Week 01(`IASR` `arXiv:2501.17805` 추가 및 약식 서지 교체)**, **Week 02(`RSP v3` 확정 반영 및 `[원문 대조 필요]` 해소)**, **Week 03(`Preparedness Framework v2` 개편 반영 및 인공지능기본법 제31조~제34조 조문 오기 정정)** 을 모두 1차 원문 기준으로 정비 완료했습니다.
 
@@ -118,7 +130,8 @@ corpuse/
 │   ├── track1_rsp_governance.md       # 트랙 1: RSP 및 거버넌스 가이드
 │   ├── track2_system_cards_evals.md   # 트랙 2: 시스템 카드 & 위험 평가
 │   ├── track3_alignment_mechanistic.md# 트랙 3: 얼라인먼트 & 해석가능성
-│   └── track4_sovereign_ai_impact.md  # 트랙 4: 소버린 AI 관점 시사점
+│   ├── track4_sovereign_ai_impact.md  # 트랙 4: 소버린 AI 관점 시사점
+│   └── track5_nextgen_agent_cyber.md  # 트랙 5 (Phase 5): 2026 하반기 차세대 에이전트·사이버 보안 실증 (Season 2)
 ├── reviews/                           # 주차별 리뷰 파일 저장소
 │   ├── template.md                    # 표준 리뷰 템플릿
 │   ├── week-01/                       # 1주차: AI 위험 지형도 (완료)
@@ -166,9 +179,12 @@ corpuse/
 │   ├── week-15/                       # 15주차: 비용 효율적 Safety 파이프라인 & 3-Speed 회수/재정렬 (완료)
 │   │   ├── README.md
 │   │   └── review_week15.md
-│   └── week-16/                       # 16주차: 16주 총정리 & 한국형 파운데이션 모델 Safety Blueprint 확정 (완결)
+│   ├── week-16/                       # 16주차: 16주 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 확정 (완결)
+│   │   ├── README.md
+│   │   └── review_week16.md
+│   └── week-17/                       # 17주차 [Phase 5 개막]: Gemini 4 Neon·Hydrogen & Gray Swan IPI 0.0% 해부 (완료)
 │       ├── README.md
-│       └── review_week16.md
+│       └── review_week17.md
 └── resources/
     ├── sovereign_ai_safety_blueprint.md # [마스터 문서] 한국형 독자 파운데이션 모델 종합 AI Safety Blueprint v1.0 (P0~P5 · 30대 출시 체크리스트)
     ├── reading_list.md                # 앤트로픽/오픈AI/딥마인드/블루닷/국내 법제 공식 링크 모음 (전수 검증 완료)

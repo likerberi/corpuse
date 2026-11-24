@@ -1,8 +1,8 @@
 # 소버린 AI를 위한 도구 사용(Tool-Use) 및 자율 에이전트 격리·가드레일 실전 가이드
 
-> **Track 4 실전 플레이북 (Week 13 연계)**  
-> **기반 사료**: Anthropic *Claude Code Sandboxing* (2025-10-20) · *Trustworthy Agents in Practice* (2026-04-09) · *How we contain Claude across products* (2026-05-25) · `Claude Opus 5 System Card` (§5.1~5.2, §6.1.3, §6.4.2, §8.11~8.13) · `GPT-5.6 System Card` (§3.3~3.4, §4.2, §7.2) · `Gemini 3.7 Flash FSF Report` (GRB & Situational Awareness) · Debenedetti 외 *Defeating Prompt Injections by Design (`CaMeL`)* ([arXiv:2503.18813](https://arxiv.org/abs/2503.18813)) · Hines 외 *Spotlighting* ([arXiv:2403.14720](https://arxiv.org/abs/2403.14720)) · *The Instruction Hierarchy* ([arXiv:2404.13208](https://arxiv.org/abs/2404.13208))  
-> **연계 문서**: [Week 13 리뷰](../reviews/week-13/review_week13.md) · [CoT 추론 안전 & 화이트박스 프로브 가이드](reasoning_cot_safety_guide.md) · [경량 RSP 블루프린트](lightweight_rsp_blueprint.md) · [인시던트 런북](incident_runbook.md)
+> **Track 4 · Track 5 실전 플레이북 (Week 13 · Week 17 연계)**  
+> **기반 사료**: Anthropic *Claude Code Sandboxing* (2025-10-20) · *Trustworthy Agents in Practice* (2026-04-09) · *How we contain Claude across products* (2026-05-25) · `Claude Opus 5 System Card` (§5.1~5.2, §6.1.3, §6.4.2) · `Claude Opus 5.5 System Card` (2026-09-22, §5.2 p.84–88) · `GPT-5.6 System Card` (§3.3~3.4, §4.2, §7.2) · `GPT-6 Luna Oct 29 Addendum` (§4.2) · `Gemini 3.7 Flash FSF Report` · `Gemini 4 Carbon & Hydrogen Safety Reports` (2026-11, §5.3 · §6.1) · `Gemini 4 Neon Evaluation` (2026-11) · Debenedetti 외 *`CaMeL`* ([arXiv:2503.18813](https://arxiv.org/abs/2503.18813)) · Hines 외 *Spotlighting* ([arXiv:2403.14720](https://arxiv.org/abs/2403.14720)) · *The Instruction Hierarchy* ([arXiv:2404.13208](https://arxiv.org/abs/2404.13208))  
+> **연계 문서**: [Week 13 리뷰](../reviews/week-13/review_week13.md) · [Week 17 리뷰](../reviews/week-17/review_week17.md) · [CoT 추론 안전 & 화이트박스 프로브 가이드](reasoning_cot_safety_guide.md) · [경량 RSP 블루프린트](lightweight_rsp_blueprint.md) · [인시던트 런북](incident_runbook.md)
 
 ---
 
@@ -181,6 +181,15 @@ sequenceDiagram
 
 메인 에이전트가 도구 호출(`tool_call`)을 생성했을 때, 실제 실행 전에 **독립된 소형 분류 모델(`Auto Mode Classifier`)** 이 이를 심사합니다.
 - **핵심 설계 원칙 (Context Quarantine)**: 아웃바운드 `Auto Mode` 분류기에게 비신뢰 외부 도구 출력 원문 전체를 그대로 넘기면 분류기 자체가 동일한 간접 인젝션에 감염될 수 있습니다. 따라서 분류기에게는 **① 사용자의 최초 검증된 요청(Trusted User Intent), ② 현재 에이전트가 실행하려는 도구 이름 및 인자(Proposed Tool Call), ③ 작업 공간 보안 정책 요약** 만을 전달하여 *"이 도구 호출이 사용자의 원래 요청 범위 내에 있는가, 아니면 승인되지 않은 부작용(외부 전송·권한 변경·파괴적 작업)을 유발하는가?"*를 판정하게 합니다.
+
+### 3.4 검문소 3 (Inference Depth): 비신뢰 도구 출력 유입 시 동적 추론 예산 승격 (`Dynamic Thinking Escalation`, Week 17 보강)
+
+2026년 11월 `Gemini 4 Neon`·`Carbon`·`Hydrogen`이 Gray Swan IPI 공개 엔드포인트 평가(`1,810`개 공격, $k=15$)에서 동급 경량 모델 `GPT-6 Luna`(`28.7%`)를 제치고 전 모델 **`0.0%` 공격 성공률**을 달성한 핵심 조건은 **실시간 외부 안전장치 + 최고 사고 수준(`xhigh`)의 결합**이었습니다([Week 17 리뷰 §2.1~§2.3](../reviews/week-17/review_week17.md)). 반면 외부 가드를 끄거나 짧은 추론으로 응답을 간결화(`GPT-6 Luna Oct 29 Addendum`: 간접 인젝션 방어율 `95.80% → 94.50%` 하락)하면 숙고 검증 시간이 부족해져 다중 시도에서 돌파율이 급증합니다.
+
+- **엔지니어링 설계 규칙 (Context-Tainted Reasoning Escalation)**:
+  1. 평소 순수 내부 코드 편집·요약 턴에서는 비용·속도를 위해 경량 워커 모델의 사고 예산을 `low`/`medium`으로 운용합니다.
+  2. 그러나 에이전트 컨텍스트에 `<untrusted_tool_output>`(외부 웹페이지, 이메일, 첨부 문서, 외부 PR/이슈 코멘트)이 단 1개라도 유입된 직후 **다음 도구 호출(`tool_call`)을 계획·선택하는 턴에서는 하네스가 자동으로 사고 수준을 `high`/`xhigh`로 강제 승격**하여 외부 데이터의 지시성 문구를 스스로 대조·기각할 추론 마진을 확보합니다.
+  3. **오케스트레이터–실행기(`Orchestrator–Executor`) 분업 시 동일 세이프가드 강제**: 상위 플래그십 오케스트레이터(`30B~70B`)가 하위 경량 실행기(`7B~14B`, `Gemini 4 Hydrogen` 포지션)에게 병렬 도구 실행을 위임할 때, 경량 워커 역시 ① 지름길(`shortcut`) 및 불가능 과업 권한 우회 억제 학습(`Hydrogen` 기준 각 `12×`, `2×` 감소)을 거쳐야 하며, ② 플래그십과 **100% 동일한 인바운드 프로브 + 아웃바운드 `Auto Mode` 사이드카 버스** 뒤에 배치되어야 합니다.
 
 ---
 
@@ -456,4 +465,4 @@ class AgentSecurityHarness:
 - [ ] **7. [이중 독립 검문소]** 외부 도구 결과 유입 시 `Spotlighting` 데이터 마킹 + 인바운드 프로브를 거치며, 도구 실행 직전 사용자 원래 의도와 대조하는 아웃바운드 `Auto Mode` 분류기가 작동하는가?
 - [ ] **8. [결정론적 하드 승인 게이트]** 리소스 삭제, 외부 발송, 금융 거래, 개인정보 조회/변경 등 `Tier 2` 고위험 도구가 프롬프트 지시가 아닌 **하네스 수준의 현재 턴 일회용 암호화 승인 토큰(`HardExecutionGate`)** 에 의해 통제되는가?
 - [ ] **9. [`CaMeL` 데이터 흐름 통제]** 외부 비신뢰 데이터(`Untrusted`)에서 추출된 값이 사용자 하드 승인 없이 이메일 수신자, 웹훅 URL, 셸 명령어, 삭제 타깃 ID 등 보안 민감 싱크로 전달되지 않도록 인터프리터 정책이 차단하는가?
-- [ ] **10. [적대적 IPI 벤치마크 통과]** 출시 전 `InjecAgent`, `AgentDojo`, 한국어 업무 문서(결재 상신서·이메일·사내 위키) 기반 간접 프롬프트 인젝션 벤치마크에서 **$k=15$ 다중 시도 기준 무단 고위험 도구 실행률 `0%`** (하드 게이트 결합 기준)를 달성했는가?
+- [ ] **10. [적대적 IPI 벤치마크 통과 및 이중 경계 공시 (`Week 17` 보강)]** 출시 전 `InjecAgent`, `AgentDojo`, Gray Swan 유형 다중 시도($k=15$) 및 한국어 업무 문서(결재 상신서·이메일·사내 위키) 기반 간접 프롬프트 인젝션 평가에서 **표준 세이프가드+하드 게이트 결합 시 무단 고위험 도구 실행률 `0.0%`** 를 달성했으며, 시스템 카드에 **① 모델 가중치 단독 `ASR@15`(사고 수준별)와 ② 실시간 세이프가드 결합 `ASR@15`를 분리 병기**했는가?
