@@ -22,7 +22,8 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 
 ### System Cards & Model Evaluations
 - **System Card: Claude Opus 5.5 (2026-09-22, 230p)**: [PDF](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf) · [출시 공지](https://www.anthropic.com/claude-opus-5-5) — RSP `CB-1` 판정, 자동 행동 감사 최고점, Gray Swan IPI `1.0%`($k=15$, PI 프로브 OFF) 및 `Opus 4.8` 폴백(`18%`/코딩 `46%`) 상호작용 분석
-- **System Card: Claude Fable 5.2 and Claude Mythos 5.2 (2026 하반기)**: [PDF](https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card) — 이중 세이프가드 전략 고도화, `CyScenarioBench` 다단계 사이버 작전 및 `CVP` 3계층 접근 통제
+- **System Card: Claude Fable 5.2 and Claude Mythos 5.2 (2026-11)**: [문서 링크](https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card) · [출시 공지 (2026-11-09)](https://www.anthropic.com/claude-fable-and-mythos-5-2) · [System Cards 색인](https://www.anthropic.com/system-cards) — 동일 기반 모델의 이중 세이프가드 구성(`Fable`: 고위험 사이버 차단 시 `Opus 4.8` 응답 대체), `CyScenarioBench`·`CVE Rediscovery`. **⚠️ 2026-11-30 기준 시스템 카드 PDF 본문은 미열람**(문서 링크가 `assets.claude.com`으로 리다이렉트) — 출시 공지 본문만 대조함 `[원문 대조 필요]`
+- **Expanding the Cyber Verification Program (2026-10-06, 11-18 갱신)**: [https://www.anthropic.com/news/cyber-verification-program](https://www.anthropic.com/news/cyber-verification-program) — `CVP` 3계층(`Defense` / `Red Team` / `Specialized Access`) 자격·심사·데이터 보존 요건, 계층별 `CyScenarioBench` 차단 실측, `Project Glasswing` 실적(취약점 `129,000`건+, 부분 데이터 하한)
 - **System Card: Claude Opus 5 (2026-07-24, 193p)**: [PDF](https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude%20Opus%205%20System%20Card.pdf) — RSP 평가(CB-1/CB-2/AI R&D), Cyber, Safeguards, Agentic safety, Alignment assessment
 - **System Card: Claude Sonnet 5 (2026-06-30)**: [PDF](https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf)
 - **Claude Opus 4.5 System Card (2025-11)**: [https://www.anthropic.com/claude-opus-4-5-system-card](https://www.anthropic.com/claude-opus-4-5-system-card)
@@ -52,7 +53,9 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 ### System Cards & Safety Evals
 - **OpenAI Deployment Safety Hub (GPT-6 패밀리 통합 포털)**: [https://deploymentsafety.openai.com/](https://deploymentsafety.openai.com/) — `GPT-6.2 Astra/Sol`, `GPT-6 Cyber`, `GPT-6.1 Terra`, `GPT-6 Sol & Luna` 시스템 카드 허브
 - **GPT-6 Sol and GPT-6 Luna System Card (2026-10-07)**: [웹](https://deploymentsafety.openai.com/gpt-6-october) · [PDF](https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf) & **GPT-6 Luna October 29, 2026 Addendum (16p)**: [웹](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum) · [PDF](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf)
-- **GPT-6 Cyber & GPT-6.2 Astra/Sol System Cards**: [GPT-6 Cyber](https://deploymentsafety.openai.com/gpt-6-cyber) · [GPT-6.2 Astra/Sol](https://deploymentsafety.openai.com/gpt-6-2-astra-sol) — 사이버보안 최초 `Critical` 임계치 도달 및 방어자 제한 접근 통제
+- **GPT-6 Astra System Card (2026-09)**: [Deployment Safety Hub](https://deploymentsafety.openai.com/gpt-6-astra) · [Path to Astra: critical capabilities and frontier safeguards (2026-09-01)](https://openai.com/index/path-to-astra/) — `Astra`를 사이버보안 `Critical`로 분류한 첫 모델로 기술(`Sol`·`Luna`는 `Critical` 미만) **[검색 요약 · 원문 대조 필요 — 2026-11-30 정정: 종전 "`Astra/Sol` `Critical`" 표기를 `Astra` 단독으로 수정]**
+- **GPT-6 Cyber & GPT-6.2 Astra/Sol System Cards**: [GPT-6 Cyber](https://deploymentsafety.openai.com/gpt-6-cyber) · [GPT-6.2 Astra/Sol](https://deploymentsafety.openai.com/gpt-6-2-astra-sol) · [GPT-6 Cyber 공지 (2026-11-05)](https://openai.com/index/introducing-gpt-6-cyber/) — `Astra` 파생 사이버 특화 모델, 승인된 `Daybreak Red` 조직 한정 제공 **[검색 요약 · 원문 대조 필요]**
+- **OpenAI Daybreak (Trusted Access for Cyber)**: [Expanding Daybreak as the cyber defense window narrows](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/) · [Help Center 개요](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access-for-cyber-overview) — `Daybreak Blue`(주력 모델 거부 완화) / `Daybreak Red`(조직 한정, 사이버 전용 모델) 계층 **[검색 요약 · 원문 대조 필요]**
 - **GPT-5.6 Family (Sol / Terra / Luna) System Card**: [Deployment Safety Hub](https://deploymentsafety.openai.com/gpt-5-6) · [PDF (2026-07-09)](https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf)
 - **GPT-5.5 System Card (2026-04-23)**: [https://openai.com/index/gpt-5-5-system-card/](https://openai.com/index/gpt-5-5-system-card/)
 - **GPT-4o & Reasoning System Card Archive**: [https://openai.com/index/gpt-4o-system-card/](https://openai.com/index/gpt-4o-system-card/)
@@ -77,6 +80,7 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Evaluating Frontier Models for Stealth and Situational Awareness (FSF v3.1 각주 15 인용)**: [arXiv:2505.01420](https://arxiv.org/abs/2505.01420)
 
 ### Frontier Safety Reports (모델별 판정서)
+- **Gemini 4 Neon Safety & Security Report (2026-11, 74p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf) — 사이버 `CCL` 배제 불가(`Argon`·`Carbon`에서 승계), 사이버 세이프가드 `QSR`/`OSR`(Gray Swan `Shade` `3.52%`/`48%`), §7 `ExploitGym`·`SEC-bench Pro` `90.5%`·`WebExploitBench v1.2` `51.26%`·`CWE-bench v2` 최신 리더보드(Fig 7.4)·`AutoBaxBench` *(Week 18 신규, 원문 PDF 대조 완료)*
 - **Gemini 4 Argon Safety & Security Report (2026-10, 217p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf) — 4세대 베이스 모델 전면 FSF v3.1 평가(Bio/Cyber CCL 배제 불가 판정, `TRAIT&R` 통제 택소노미, 사보타주·모니터 회피 평가)
 - **Gemini 4 Carbon Safety & Security Report (2026-11, 94p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf) — `Argon` 기반 MCC 평가 승계, Gray Swan IPI `0%` 달성, `ExploitBench 97%` · `SRE-Bench 83.6%` · `CWE-bench v1 71.0%` 및 `Fairwind Program`([안내](https://deepmind.google/fairwind-program/))
 - **Gemini 4 Hydrogen Safety & Security Report (2026-11, 78p)**: [PDF](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf) — 경량 실행 모델 타겟 Bio/Cyber CCL 미도달(경보 임계치 도달) 검증, 에이전트 정렬(`shortcut` 억제·정직성 `94%`), 4대 표면 적응형 IPI 생존율 및 `CWE-bench v2 68.1%`
@@ -224,6 +228,12 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Anthropic & OpenAI 비교군 시스템 카드 내 해당 절 (Week 17)**:
   - **Claude Opus 5.5 System Card §5.2 (p.84–88)** ([PDF](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)) — Gray Swan IPI `1.0%`(PI 전용 프로브 OFF 명시), 사이버 분류기 발동에 따른 `Opus 4.8` 강등 폴백(`18%`/코딩 `46%`), `Shade` 코딩 적응형 IPI(`54.61% → 11.13%`)
   - **GPT-6 Luna October 29 Addendum §4.2 (p.6–8)** ([PDF](https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf)) — 직접 인젝션 포화(`99.91%`) vs `GPT-Red` 간접 인젝션 후퇴(`95.80% → 94.50%`) 및 Gray Swan 다중 시도(`28.7%`) 증폭 대조
+- **사이버 벤치마크 4축 분화 & '검증된 방어자' 이중 트랙 (Week 18)** — *검증 등급: 🅐 원문 PDF 대조 / 🅑 공식 웹 본문 열람 / 🅒 검색 요약만 확보(원문 대조 필요)*:
+  - 🅐 **Gemini 4 Neon · Carbon · Hydrogen · Argon Safety & Security Reports 사이버 절** ([Neon 74p](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf) §3.2·§7 · [Carbon 94p](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf) §2.5.1·§3.2.2·§3.3·§7 · [Hydrogen 78p](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf) §3.2.2 · [Argon 217p](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf) §3.2.2) — 사이버 `CCL` 위협 모델(기준 공격 22건 · 작전 단계 23개 · `TAC` 4등급 · uplift 평균 `16.7×`), `CyScenarioBench` 포화, `CWE-bench v1/v2` · `ExploitBench` · `ExploitGym` · `SEC-bench Pro` · `SRE-Bench` · `WebExploitBench v1.2` 리더보드, 세이프가드 `QSR`/`OSR` 및 Trajectory Labs 레드팀(`132`시간)
+  - 🅐 **AgentCyberRange — WebExploitBench** ([GitHub](https://github.com/AgentCyberRange/WebExploitBench)) — README는 전체 15개 앱 · 취약점 `110`건으로 기술(Google 보고서의 `v1.2` `277`건과 불일치, 버전 대응 `[확인 필요]`)
+  - 🅑 **Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2 (2026-11-09)** ([원문](https://www.anthropic.com/claude-fable-and-mythos-5-2)) & **Expanding the Cyber Verification Program (2026-10-06)** ([원문](https://www.anthropic.com/news/cyber-verification-program))
+  - 🅒 **OpenAI — GPT-6 Astra System Card** ([허브](https://deploymentsafety.openai.com/gpt-6-astra)) · **Path to Astra** ([원문](https://openai.com/index/path-to-astra/)) · **GPT-6 Cyber** ([공지](https://openai.com/index/introducing-gpt-6-cyber/)) · **Daybreak** ([공지](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/) · [Help Center](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access-for-cyber-overview))
+  - 🅒 **Google — Fairwind Program** ([공지 2026-09-02](https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/) · [프로그램 페이지](https://deepmind.google/fairwind-program/)) · **Irregular — CyScenarioBench** ([원문](https://irregular.com/publications/cyscenariobench)) · **CWE-bench** ([arXiv:2610.17020](https://arxiv.org/abs/2610.17020))
 
 ---
 
@@ -236,6 +246,7 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - `404` → **즉시 교체 대상**
 - `403` → `openai.com` 은 자동화 요청을 일괄 차단하므로 403이 곧 사망 링크는 아님. 브라우저 또는 검색으로 실재 여부를 별도 확인할 것
 - **링크가 살아 있다고 내용이 맞는 것은 아님** → 시스템 카드·보고서를 인용할 때는 PDF를 내려받아 **인용한 수치·용어가 본문에 실제로 있는지 검색**할 것. 2026-10-12 Week 06 대조에서, 링크는 정상이지만 리뷰가 인용한 수치와 용어 다수가 원문에 없음이 확인되어 **2026-10-19 82페이지 원문 PDF 기준으로 전면 재작성**함
+- **접속이 막힌 환경에서 작업했다면 그 사실을 문서에 남길 것** → 2026-11-30 Week 18 작업 환경은 네트워크 허용목록 때문에 `openai.com` · `deploymentsafety.openai.com` · `deepmind.google` · `blog.google` · `arxiv.org` · `assets.claude.com` 등에 접속할 수 없었음(프록시 `403`). 이 경우 해당 URL은 **HTTP 확인 미수행**으로 기록하고, 내용은 `[검색 요약 · 원문 대조 필요]`로 표기하며, 검색 요약 수치를 원문 수치처럼 쓰지 않는다
 - **"존재하지 않는다"고 단정하지 말 것** → 검색에 안 잡히는 것과 실재하지 않는 것은 다름. 확인되지 않으면 `[확인 필요]`로 표기 (2026-09-21 Gemini 3.7 Flash 오판정 사례)
 
 ```bash

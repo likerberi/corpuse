@@ -94,13 +94,15 @@ flowchart TD
 | Week 15 | 독자 파운데이션 모델사를 위한 비용 효율적 Safety 파이프라인 & 비상 대응(Rollback/Re-align) | 2026-11-16 | ✅ 완료 | [review_week15.md](reviews/week-15/review_week15.md) |
 | Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 작성 (Safety Case · 30대 출시 체크리스트 확정) | 2026-11-23 | ✅ 완료 | [review_week16.md](reviews/week-16/review_week16.md) |
 | Week 17 | **[Phase 5 개막]** `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 공학적 해부 (`Opus 5.5`·`Fable 5.2`·`GPT-6 Luna` 원문 교차 검증) | 2026-11-24 | ✅ 완료 | [review_week17.md](reviews/week-17/review_week17.md) |
-| Week 18 | 공세·방어 사이버 벤치마크 분화(`CWE-bench v2`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 거버넌스 | 예정 | ⏳ 예정 | — |
+| Week 18 | 공세·방어 사이버 벤치마크 4축 분화(`CWE-bench v1/v2`·`ExploitGym`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 이중 트랙 거버넌스 *(Google 원문 PDF 대조 완료 · OpenAI 부분은 검색 요약, 원문 대조 필요)* | 2026-11-30 | ✅ 완료 | [review_week18.md](reviews/week-18/review_week18.md) |
 | Week 19 | 선행 평가 상속(`MCC`)의 실전 한계와 Control 감시가능성 논쟁 (`Gemini 4 Argon→Carbon→Neon` & Redwood 비판) | 예정 | ⏳ 예정 | — |
 | Week 20 | Phase 5 총정리 & 한국형 파운데이션 모델 Safety Blueprint `v2.0` 확정 (오케스트레이터-실행기 안전 스택 & `K-Defender` 트랙) | 예정 | ⏳ 예정 | — |
 
 > 🏁 **Season 1 (16주) 완결 및 Phase 5 (Week 17~20, Season 2) 개막 (2026-11-24~)**: Track 1~4 전 과정 완결본인 **[`resources/sovereign_ai_safety_blueprint.md`](resources/sovereign_ai_safety_blueprint.md) (`v1.0`)** 위에, 2026년 가을 출시된 차세대 프론티어 모델군(`Gemini 4 Carbon/Neon/Hydrogen`, `Claude Opus 5.5 / Fable 5.2`, `GPT-6 Astra/Sol/Luna`)의 에이전트·사이버 보안 실증과 통제 평가 논쟁을 4주간 추가 검증하여 `Blueprint v2.0`으로 고도화합니다.
 >
 > ✅ **정정 및 사료 보강 완료 이력 (2026-10-19 · 2026-11-12)**: 2026-10-19 **Week 04(DeepMind FSF v3.1)** 와 **Week 06(OpenAI GPT-5.6 System Card)** 전면 재작성에 이어, 2026-11-12 초기 주차였던 **Week 01(`IASR` `arXiv:2501.17805` 추가 및 약식 서지 교체)**, **Week 02(`RSP v3` 확정 반영 및 `[원문 대조 필요]` 해소)**, **Week 03(`Preparedness Framework v2` 개편 반영 및 인공지능기본법 제31조~제34조 조문 오기 정정)** 을 모두 1차 원문 기준으로 정비 완료했습니다.
+>
+> ⚠️ **Week 18 사료 검증 상태 (2026-11-30)**: Google `Gemini 4` 안전 보고서 4종은 원문 PDF를 대조했고 Anthropic은 출시 공지·`CVP` 공지 본문을 열람했습니다. **OpenAI 시스템 카드(`GPT-6 Astra`·`GPT-6 Cyber`)·`Daybreak`, Google `Fairwind` 공지, `CWE-bench` 논문, `Fable 5.2 & Mythos 5.2 System Card` PDF는 작업 환경의 네트워크 제한으로 원문을 읽지 못해** 검색 요약에만 의존했고 리뷰에 `🅒 [검색 요약 · 원문 대조 필요]`로 표기했습니다. 특히 `GPT-6 Astra`의 사이버 `Critical` 판정은 미확정이며, 원문 대조 후 갱신이 필요합니다.
 
 ---
 
@@ -182,19 +184,22 @@ corpuse/
 │   ├── week-16/                       # 16주차: 16주 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 확정 (완결)
 │   │   ├── README.md
 │   │   └── review_week16.md
-│   └── week-17/                       # 17주차 [Phase 5 개막]: Gemini 4 Neon·Hydrogen & Gray Swan IPI 0.0% 해부 (완료)
+│   ├── week-17/                       # 17주차 [Phase 5 개막]: Gemini 4 Neon·Hydrogen & Gray Swan IPI 0.0% 해부 (완료)
+│   │   ├── README.md
+│   │   └── review_week17.md
+│   └── week-18/                       # 18주차: 사이버 벤치마크 4축 분화 & '검증된 방어자' 이중 트랙 (완료, OpenAI 사료는 원문 대조 필요)
 │       ├── README.md
-│       └── review_week17.md
+│       └── review_week18.md
 └── resources/
     ├── sovereign_ai_safety_blueprint.md # [마스터 문서] 한국형 독자 파운데이션 모델 종합 AI Safety Blueprint v1.0 (P0~P5 · 30대 출시 체크리스트)
     ├── reading_list.md                # 앤트로픽/오픈AI/딥마인드/블루닷/국내 법제 공식 링크 모음 (전수 검증 완료)
-    ├── lightweight_rsp_blueprint.md   # 한국형 소버린 AI를 위한 경량 RSP & 비상 거버넌스 블루프린트 (Week 16 현행화)
+    ├── lightweight_rsp_blueprint.md   # 한국형 소버린 AI를 위한 경량 RSP & 비상 거버넌스 블루프린트 (Week 16 현행화 + Week 18 §5 K-Defender Tier 초안)
     ├── incident_runbook.md            # 회수–재배포 인시던트 런북 (탐지→채점→차단→핫픽스/가중치롤백 분기→재배포→공개보고)
     ├── reasoning_cot_safety_guide.md  # 소버린 AI를 위한 CoT 추론 안전 모니터링 & 가드레일 실전 가이드 (+ §6 감시가능성 보존 · §7 화이트박스 프로브/SAE/NLA 결합)
     ├── frontier_eval_playbook.md      # 프론티어 위험 평가 설계 플레이북 (3단 임계치 · 평가 무결성 · 부정행위 검수 · §10 기만·사보타주·샌드배깅 검증)
     ├── korean_ai_constitution_guide.md# 한국형 인공지능 헌법 20조항 완결판, 인공지능기본법 엔지니어링 매핑 및 자모 정규화/RBRM 플레이북
     ├── whitebox_monitoring_guide.md   # 화이트박스 감사 & 활성값 모니터링 실전 가이드 (프로브 운영 · 조향 규칙 · 모델 비교 감사 · 증거 등급)
-    ├── agent_containment_guide.md     # 에이전트 봉쇄(Containment) 체크리스트 · 이그레스 역량 심사 · KISA 제로트러스트 매핑 가이드
+    ├── agent_containment_guide.md     # 에이전트 봉쇄(Containment) 체크리스트 · 이그레스 역량 심사 · KISA 제로트러스트 매핑 · §7.5 방어자 트랙 봉쇄 요건(Week 18)
     ├── agentic_tool_guardrails_guide.md # 소버린 AI를 위한 도구 사용(Tool-Use) 및 자율 에이전트 격리·가드레일 실전 가이드 (OS/VM 샌드박스 · MITM 프록시 · CaMeL · 하드 승인 게이트)
     └── cost_efficient_safety_pipeline_guide.md # 소버린 AI를 위한 ~1% 오버헤드 캐스케이드 가드레일 · 자동 레드팀 · 3-Speed 핫픽스/재정렬 실전 가이드
 ```
