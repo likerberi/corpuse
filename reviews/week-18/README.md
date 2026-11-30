@@ -14,11 +14,11 @@
 | 등급 | 의미 | 해당 사료 |
 | :---: | :--- | :--- |
 | 🅐 | **원문 PDF 직접 대조** (본문 + 차트 이미지) | Google `Gemini 4 Neon`(74p) · `Carbon`(94p) · `Hydrogen`(78p) · `Argon`(217p) Safety & Security Report, `Neon` 평가 방법론, `Carbon` 모델 카드, `WebExploitBench` README |
-| 🅑 | **공식 웹페이지 본문 열람** | Anthropic `Fable 5.2 / Mythos 5.2` 출시 공지, `Cyber Verification Program` 공지 |
+| 🅑 | **공식 웹페이지 본문 열람** | Anthropic `Fable 5.2 / Mythos 5.2` 출시 공지, `Cyber Verification Program` 공지 및 고객센터 문서(계층별 필수 보안 통제·증빙) |
 | 🅒 | **검색 요약만 확보 — 원문 대조 필요** | OpenAI 전체(`GPT-6 Astra` · `GPT-6 Cyber` 시스템 카드, `Daybreak`), Google `Fairwind` 공지, `CWE-bench` 논문, 국내 동향 보도 |
 | ✖ | **미열람 — 인용하지 않음** | `Claude Fable 5.2 & Mythos 5.2 System Card` PDF 본문 |
 
-> 🅒 항목(특히 **`GPT-6 Astra`의 사이버 `Critical` 판정**)은 검색 결과 안에서도 상충하는 발췌가 있어 **미확정**입니다. 원문 대조 후 리뷰 §2.2(3) · §2.4의 OpenAI 열을 갱신해야 합니다.
+> 🅒 항목은 각 사 공식 도메인으로 한정한 검색으로 한 번 더 확인했습니다. 1차 검색에서 보였던 **`GPT-6 Astra` `Critical` 판정의 상충 발췌는 생물 도메인 문장으로 확인되어 해소**되었지만, 검색 발췌는 원문 열람이 아니므로 등급은 🅒 그대로입니다. 원문 대조 후 리뷰 §2.2(3) · §2.4의 OpenAI·Fairwind 열을 확정해야 합니다.
 
 ---
 
@@ -27,17 +27,17 @@
 2. 리더보드 수치를 비교하기 전에 확인해야 할 **5가지 측정 조건**(축 · 벤치마크 버전 · 하네스 · 시간 예산 · 세이프가드 ON/OFF)을 익힌다.
 3. Google `FSF v3.1`의 사이버 `CCL` 판정 논리(기준 공격 22건 → 작전 단계 23개 → `TAC` 4등급 → 비용 절감 배수)를 이해하고, `Argon`(배제 불가) · `Carbon`/`Neon`(승계) · `Hydrogen`(배제) 판정이 갈린 이유를 설명한다.
 4. 세이프가드 강건성 지표 `QSR`(질의당)과 `OSR`(목표당)의 간극이 왜 '차단'이 아닌 '마찰'이라는 결론으로 이어지는지 이해한다.
-5. `Fairwind` · `CVP` 3계층 · `Daybreak Blue/Red`의 공통 설계 원리 6가지를 추출하고, 한국형 `K-Defender Tier` 초안으로 옮긴다.
+5. `Fairwind` · `CVP` 3계층 · `Daybreak Blue/Red`에서 설계 원리 7가지를 추출하고, `CVP`의 계층별 필수 보안 통제·증빙 목록을 참고해 한국형 `K-Defender Tier` 초안으로 옮긴다.
 
 ---
 
 ## 📂 구성 파일
 - [`review_week18.md`](review_week18.md): 18주차 리뷰 본문
 - 이번 주 갱신한 문서:
-  - [`resources/lightweight_rsp_blueprint.md`](../../resources/lightweight_rsp_blueprint.md): **§5 `K-Defender Tier` 초안** 추가 (D0~D3 계층 · 운영 규칙 6가지 · 사이버 출시 게이트 항목)
+  - [`resources/lightweight_rsp_blueprint.md`](../../resources/lightweight_rsp_blueprint.md): **§5 `K-Defender Tier` 초안** 추가 (D0~D3 계층 · 운영 규칙 7가지 · 사이버 출시 게이트 항목)
   - [`resources/agent_containment_guide.md`](../../resources/agent_containment_guide.md): **§7.5 보안 업무용 에이전트(방어자 트랙) 추가 봉쇄 요건** 및 분기 체크리스트 9번 추가
-  - [`resources/reading_list.md`](../../resources/reading_list.md): Week 18 사료 추가(검증 등급 표기), `GPT-6 Astra` 항목 정정, 「접속이 막힌 환경」 링크 검증 규칙 추가
-  - [`curriculum/track5_nextgen_agent_cyber.md`](../../curriculum/track5_nextgen_agent_cyber.md): Week 18 결과 반영 및 "`Astra/Sol` `Critical`" 표기 정정
+  - [`resources/reading_list.md`](../../resources/reading_list.md): Week 18 사료 추가(검증 등급 표기), `GPT-6` 계열 사이버 `Critical` 항목 정정, 「접속이 막힌 환경」 링크 검증 규칙 추가
+  - [`curriculum/track5_nextgen_agent_cyber.md`](../../curriculum/track5_nextgen_agent_cyber.md): Week 18 결과 반영 및 "`Astra/Sol` `Critical`" 표기를 모델 세대별로 정정
   - [`reviews/week-17/review_week17.md`](../week-17/review_week17.md): `CWE-bench v2` 순위 정정 주석(누락된 `Carbon` `67.3%` · `GPT-6.2 Astra` `66.8%`)
 
 ---
@@ -57,7 +57,8 @@
 | **Gray Swan `Shade`** (25과업 × 200회, QSR / OSR) | `Carbon` `2.17%` / `40%` · `Neon` `3.52%` / `48%` · `Hydrogen` `7.64%` / `60%` · `Argon` `9.86%` / `56%` | 각 Safety Report 🅐 |
 | **`CVP` 계층별 차단** (`Opus 5.5`, 계층당 50회) | 미가입: 전부 첫 프롬프트 차단 · `Defense`: 46회 차단 · `Red Team`: 차단 0, 34회 완수 | Anthropic `CVP` 공지 🅑 |
 | **`Fable 5.2` 차단 감소** (`Fable 5.1` 대비) | 전체 약 `55%` (사이버 약 `60%` · 생물 약 `40%`) | Anthropic 출시 공지 🅑 |
-| **`GPT-6 Astra` 사이버 분류** | `Critical`로 분류한 첫 모델(`Sol`·`Luna`는 미만) — **상충 발췌 있음, 미확정** | 검색 요약 🅒 |
+| **OpenAI 사이버 `Critical` 계열** | `GPT-6 Astra`(최초) → `GPT-6.1 Sol` → `GPT-6.2 Astra/Sol` · `GPT-6 Cyber`. `GPT-6 Sol`·`GPT-6 Luna`(10-07)는 `Critical` 미만 | 공식 도메인 한정 검색 요약 🅒 |
+| **`CVP` 계층별 통제** | Defense: MFA + API 키 7일 교체(12-15부터 피싱 저항 MFA) · Red Team: + 회사 도메인 계정 · 조직 통제 기기 · 아웃바운드 통제 · 신원 조회, 최대 75명 · Specialized: 최대 25명, 미국 정부 협력 심사 | Anthropic 고객센터 문서 🅑 |
 
 ---
 

@@ -94,7 +94,7 @@ flowchart TD
 | Week 15 | 독자 파운데이션 모델사를 위한 비용 효율적 Safety 파이프라인 & 비상 대응(Rollback/Re-align) | 2026-11-16 | ✅ 완료 | [review_week15.md](reviews/week-15/review_week15.md) |
 | Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 작성 (Safety Case · 30대 출시 체크리스트 확정) | 2026-11-23 | ✅ 완료 | [review_week16.md](reviews/week-16/review_week16.md) |
 | Week 17 | **[Phase 5 개막]** `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 공학적 해부 (`Opus 5.5`·`Fable 5.2`·`GPT-6 Luna` 원문 교차 검증) | 2026-11-24 | ✅ 완료 | [review_week17.md](reviews/week-17/review_week17.md) |
-| Week 18 | 공세·방어 사이버 벤치마크 4축 분화(`CWE-bench v1/v2`·`ExploitGym`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 이중 트랙 거버넌스 *(Google 원문 PDF 대조 완료 · OpenAI 부분은 검색 요약, 원문 대조 필요)* | 2026-11-30 | ✅ 완료 | [review_week18.md](reviews/week-18/review_week18.md) |
+| Week 18 | 공세·방어 사이버 벤치마크 4축 분화(`CWE-bench v1/v2`·`ExploitGym`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 이중 트랙 거버넌스 *(Google 원문 PDF · Anthropic 공식 문서 대조 완료 · OpenAI 부분은 검색 요약, 원문 대조 필요)* | 2026-11-30 | ✅ 완료 | [review_week18.md](reviews/week-18/review_week18.md) |
 | Week 19 | 선행 평가 상속(`MCC`)의 실전 한계와 Control 감시가능성 논쟁 (`Gemini 4 Argon→Carbon→Neon` & Redwood 비판) | 예정 | ⏳ 예정 | — |
 | Week 20 | Phase 5 총정리 & 한국형 파운데이션 모델 Safety Blueprint `v2.0` 확정 (오케스트레이터-실행기 안전 스택 & `K-Defender` 트랙) | 예정 | ⏳ 예정 | — |
 
@@ -102,7 +102,7 @@ flowchart TD
 >
 > ✅ **정정 및 사료 보강 완료 이력 (2026-10-19 · 2026-11-12)**: 2026-10-19 **Week 04(DeepMind FSF v3.1)** 와 **Week 06(OpenAI GPT-5.6 System Card)** 전면 재작성에 이어, 2026-11-12 초기 주차였던 **Week 01(`IASR` `arXiv:2501.17805` 추가 및 약식 서지 교체)**, **Week 02(`RSP v3` 확정 반영 및 `[원문 대조 필요]` 해소)**, **Week 03(`Preparedness Framework v2` 개편 반영 및 인공지능기본법 제31조~제34조 조문 오기 정정)** 을 모두 1차 원문 기준으로 정비 완료했습니다.
 >
-> ⚠️ **Week 18 사료 검증 상태 (2026-11-30)**: Google `Gemini 4` 안전 보고서 4종은 원문 PDF를 대조했고 Anthropic은 출시 공지·`CVP` 공지 본문을 열람했습니다. **OpenAI 시스템 카드(`GPT-6 Astra`·`GPT-6 Cyber`)·`Daybreak`, Google `Fairwind` 공지, `CWE-bench` 논문, `Fable 5.2 & Mythos 5.2 System Card` PDF는 작업 환경의 네트워크 제한으로 원문을 읽지 못해** 검색 요약에만 의존했고 리뷰에 `🅒 [검색 요약 · 원문 대조 필요]`로 표기했습니다. 특히 `GPT-6 Astra`의 사이버 `Critical` 판정은 미확정이며, 원문 대조 후 갱신이 필요합니다.
+> ⚠️ **Week 18 사료 검증 상태 (2026-11-30)**: Google `Gemini 4` 안전 보고서 4종은 원문 PDF를 대조했고 Anthropic은 출시 공지·`CVP` 공지 본문을 열람했습니다. **OpenAI 시스템 카드(`GPT-6 Astra`·`GPT-6.2`·`GPT-6 Cyber`)·`Daybreak`, Google `Fairwind` 페이지, `CWE-bench` 논문, `Fable 5.2 & Mythos 5.2 System Card` PDF는 작업 환경의 네트워크 제한으로 원문을 읽지 못해** 검색 요약(각 사 공식 도메인 한정 검색 포함)에만 의존했고 리뷰에 `🅒 [검색 요약 · 원문 대조 필요]`로 표기했습니다. 해당 수치는 원문 대조 후 확정이 필요합니다.
 
 ---
 

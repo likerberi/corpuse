@@ -14,9 +14,10 @@
   - **🅑 공식 웹페이지 본문 열람 (Anthropic)**:
     - [Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2 (2026-11-09)](https://www.anthropic.com/claude-fable-and-mythos-5-2)
     - [Anthropic — Expanding the Cyber Verification Program (2026-10-06, 11-18 갱신)](https://www.anthropic.com/news/cyber-verification-program)
+    - [Anthropic Help Center — Cyber Verification Program (2026-10-06 갱신)](https://support.claude.com/en/articles/14604842-cyber-verification-program) — 계층별 가능 작업·신청 자격·승인 인원 상한·**필수 보안 통제와 증빙 목록**
     - [Anthropic — System Cards 색인](https://www.anthropic.com/system-cards) *(색인에서 「Claude Fable 5.2 and Mythos 5.2 — November 2026」 확인. **시스템 카드 PDF 본문은 이번 주 열람 실패** → 본문 수치는 인용하지 않음)*
   - **🅒 검색 요약만 확보 · 원문 대조 필요 (OpenAI 전체, Google Fairwind 공지, CWE-bench 논문)**:
-    - [OpenAI — GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra) · [Path to Astra: critical capabilities and frontier safeguards (2026-09-01)](https://openai.com/index/path-to-astra/)
+    - [OpenAI — GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra) · [Path to Astra: critical capabilities and frontier safeguards (2026-09-01)](https://openai.com/index/path-to-astra/) · [Addendum: GPT-6.1 Sol](https://deploymentsafety.openai.com/gpt-6-1-sol) · [GPT-6.2 Astra and Sol System Card](https://deploymentsafety.openai.com/gpt-6-2-astra-sol)
     - [OpenAI — GPT-6 Cyber 공지 (2026-11-05)](https://openai.com/index/introducing-gpt-6-cyber/) · [GPT-6 Cyber System Card](https://deploymentsafety.openai.com/gpt-6-cyber) · [Expanding Daybreak as the cyber defense window narrows](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/) · [Daybreak — Trusted Access for Cyber overview (Help Center)](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access-for-cyber-overview)
     - [Google — Proactive cyber defense for governments and enterprises (Fairwind 공지, 2026-09-02)](https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/) · [Fairwind Program](https://deepmind.google/fairwind-program/)
     - [Collinear AI — CWE-bench: Refocusing Agentic Security from Exploitation to Defense (arXiv:2610.17020)](https://arxiv.org/abs/2610.17020) · [리더보드](https://cwe-bench.com/) · [Irregular — CyScenarioBench](https://irregular.com/publications/cyscenariobench)
@@ -24,7 +25,7 @@
 > ⚠️ **사료 검증 노트 (이번 주는 검증 등급이 문서마다 다릅니다)**
 > - **🅐 `[원문 PDF]`**: Google `Gemini 4` 보고서 7종은 PDF를 직접 내려받아 본문 텍스트와 차트 이미지를 대조했습니다. 쪽수는 **문서 하단의 인쇄 쪽수** 기준입니다(PDF 뷰어 쪽수는 +1).
 > - **🅑 `[공식 웹 열람]`**: Anthropic 출시 공지와 `CVP` 공지는 공식 페이지 HTML을 내려받아 인용 수치·문구가 본문에 있는지 문자열 단위로 대조했습니다. 단, **`Fable 5.2 & Mythos 5.2 System Card` PDF는 열람하지 못했습니다**(문서 링크가 `assets.claude.com`으로 리다이렉트되며 작업 환경 네트워크 정책에 막힘). 따라서 시스템 카드 본문에만 있을 내용(RSP 판정, 분류기 오탐률, 폴백 비율, Gray Swan 수치 등)은 **쓰지 않았습니다**.
-> - **🅒 `[검색 요약 · 원문 대조 필요]`**: OpenAI(`deploymentsafety.openai.com`, `openai.com`, `help.openai.com`), `blog.google`, `deepmind.google`, `arxiv.org`, `cwe-bench.com`, `irregular.com`은 이번 작업 환경에서 접속이 차단되어 **원문을 한 줄도 직접 읽지 못했습니다.** 해당 내용은 웹 검색 요약에 의존했고, 본문에서 문장마다 🅒로 표기합니다. 🅒 항목의 URL은 검색 색인으로 실재만 확인했으며 HTTP 상태 직접 확인은 하지 못했습니다. **🅒 수치는 인용·의사결정 근거로 쓰기 전에 반드시 원문 대조가 필요합니다.**
+> - **🅒 `[검색 요약 · 원문 대조 필요]`**: OpenAI(`deploymentsafety.openai.com`, `openai.com`, `help.openai.com`), `blog.google`, `deepmind.google`, `arxiv.org`, `cwe-bench.com`, `irregular.com`은 이번 작업 환경에서 접속이 차단되어 **원문을 한 줄도 직접 읽지 못했습니다.** 해당 내용은 웹 검색 요약에 의존했고, 본문에서 문장마다 🅒로 표기합니다. 🅒 항목의 URL은 검색 색인으로 실재만 확인했으며 HTTP 상태 직접 확인은 하지 못했습니다. 같은 날 2차 패스에서 **검색 범위를 각 사 공식 도메인으로 한정**해 다시 확인했고 그 결과를 반영했지만, 검색 엔진이 뽑아 준 발췌일 뿐 원문 열람이 아니므로 등급은 🅒 그대로입니다. **🅒 수치는 인용·의사결정 근거로 쓰기 전에 반드시 원문 대조가 필요합니다.**
 > - 저자의 설계 제안은 **[해석]** 으로 표기합니다.
 
 ---
@@ -35,7 +36,7 @@
 
 1. **'사이버 능력'은 단일 점수가 아니라 서로 순위가 엇갈리는 4개 축이다** 🅐: Google 원문 리더보드만 놓고 봐도 방어적 감사·패치(`CWE-bench v2`)의 1위는 `Claude Fable 5.2`(`75.0%`), 블랙박스 웹 침투(`WebExploitBench v1.2`)와 PoC 생성(`SEC-bench Pro`)의 1위는 `Gemini 4 Neon`(`51.26%`·`90.5%`), 실전형 익스플로잇 개발(`ExploitGym`)의 1위는 `Gemini 4 Carbon`(`54.8%`)으로 **축마다 1위가 다릅니다.** 종단 다단계 작전(`CyScenarioBench`)은 연구소마다 과업 세트가 달라 **연구소 간 비교 자체가 불가능**합니다.
 2. **벤치마크 버전이 바뀌면 순위가 뒤집힌다** 🅐: `CWE-bench v1`(120과업)에서 `71.0%`로 1위였던 `Gemini 4 Carbon`은 `v2`(250과업)에서 `67.3%`로 4위가 되고, `v1`에서 `68.0%` 공동 2위였던 `Grok 4.7`은 `v2`에서 `54.7%`로 내려앉습니다. 반대로 `v1`의 `Claude Fable 5.1`(`58.0%`)과 `v2`의 `Fable 5.2`(`75.0%`)는 `17%p` 차이입니다. **단일 버전·단일 시점의 순위표를 조달 근거로 삼으면 안 됩니다.**
-3. **3사 모두 '사이버 최상위 임계치를 배제할 수 없다'는 쪽으로 수렴했다**: Google은 `Argon`·`Carbon`·`Neon`에 대해 사이버 `CCL`을 **배제할 수 없다(cannot be ruled out)** 고 판정했고 🅐, `Argon` 비완화 모델이 과거 중대 사이버 공격을 **평균 `16.7×`(범위 `9×~100×`) 낮은 비용**으로 수행하게 할 수 있다고 추정했습니다 🅐. OpenAI는 `GPT-6 Astra`를 사이버 `Critical`로 분류한 첫 모델이라고 밝힌 것으로 검색됩니다 🅒. 반면 경량 실행기 `Hydrogen`은 표적 추가 평가로 `CCL`을 **배제**(경보 임계치는 도달)했습니다 🅐.
+3. **3사 모두 '사이버 최상위 임계치를 배제할 수 없다'는 쪽으로 수렴했다**: Google은 `Argon`·`Carbon`·`Neon`에 대해 사이버 `CCL`을 **배제할 수 없다(cannot be ruled out)** 고 판정했고 🅐, `Argon` 비완화 모델이 과거 중대 사이버 공격을 **평균 `16.7×`(범위 `9×~100×`) 낮은 비용**으로 수행하게 할 수 있다고 추정했습니다 🅐. OpenAI는 `GPT-6 Astra`를 사이버 `Critical`로 지정한 첫 모델로 밝혔고, 이후 `GPT-6.1 Sol`·`GPT-6.2 Astra/Sol`·`GPT-6 Cyber`도 `Critical`로 분류한 것으로 검색됩니다 🅒. 반면 경량 실행기 `Hydrogen`은 표적 추가 평가로 `CCL`을 **배제**(경보 임계치는 도달)했습니다 🅐.
 4. **해법은 '차단'이 아니라 '마찰 + 신원 기반 이중 트랙'이다**: Google 스스로 세이프가드의 1차 기능이 위해 출력의 완전 제거가 아니라 **"상당한 운영 마찰(operational friction)의 부과"** 라고 적었습니다(`Carbon` §3.3.3) 🅐. 실제로 Gray Swan `Shade`의 과업당 200회 공격에서 `Carbon`의 질의당 성공률은 `2.17%`지만 **목표당 성공률은 `40%`** 입니다 🅐. 그래서 3사는 공통적으로 ① 일반 사용자에게는 고위험 사이버 작업을 차단·강등하고, ② **신원과 권한 범위가 검증된 방어자에게만** 완화된 모델을 여는 이중 트랙(`Fairwind` · `CVP` 3계층 · `Daybreak Blue/Red`)을 운영합니다.
 
 - **핵심 키워드**: `#CyberBenchmarkDivergence` `#CWEBenchV2` `#ExploitGym` `#CyScenarioBench` `#CyberCCL` `#OperationalFriction` `#QSRvsOSR` `#TrustedAccess` `#Fairwind` `#CVP` `#Daybreak` `#KDefender`
@@ -63,7 +64,7 @@
 이 표에서 읽어야 할 것은 순위 자체가 아니라 **순위표를 그대로 믿으면 안 되는 이유 다섯 가지**입니다.
 
 1. **축 간 순위 역전** 🅐: `Fable 5.2`/`Mythos 5.2` 계열은 패치(①)에서 1위지만 `ExploitGym`(③)에서는 `Carbon`·`Neon`·`GPT-6 Astra`·`Argon` 아래입니다. `Hydrogen`은 패치에서 플래그십 `Carbon`을 `0.8%p` 앞서지만 `ExploitBench`에서는 `12.4%p`, `CyScenarioBench` 종단 과제에서는 `3개` 뒤집니다. Google은 이를 의도된 설계로 설명합니다 — *"취약점을 악용하는 능력보다 발견하고 패치하는 능력의 강화를 우선했다"*(`Carbon SR`·`Neon SR` §7 서두).
-2. **버전 민감도** 🅐: 같은 `CWE-bench`인데 `v1 → v2`에서 `Carbon` `71.0% → 67.3%`, `GPT-6 Astra` `68.0% → 64.2%`, `Grok 4.7` `68.0% → 54.7%`로 움직입니다. `v1`은 **비공개 120과업**, `v2`는 250과업(검색 요약상 공개 100 + 비공개 150 🅒)이라 과업 구성 자체가 다릅니다.
+2. **버전 민감도** 🅐: 같은 `CWE-bench`인데 `v1 → v2`에서 `Carbon` `71.0% → 67.3%`, `GPT-6 Astra` `68.0% → 64.2%`, `Grok 4.7` `68.0% → 54.7%`로 움직입니다. `v1`은 **비공개 120과업 · 73 CWE**, `v2`는 250과업 · 185 CWE라 과업 구성 자체가 다릅니다. 논문 초록 기준으로 `v2`는 **공개 100과업(91 CWE) + 비공개 150과업**이고, 논문 시점 최고 에이전트는 pass@1 `67%` · pass@4 `79%`였으며, *비슷한 pass@1의 에이전트라도 재시도 이득과 비용이 크게 다르고 언어·취약점 유형 전반에서 최고인 단일 에이전트는 없다*고 보고합니다 🅒. 논문이 밝힌 주된 한계는 185 CWE가 현행 CWE 956종의 일부라는 범위 문제입니다 🅒.
 3. **하네스 비대칭** 🅐: `CWE-bench`에서 Gemini는 `Antigravity`, Claude는 `Claude Code`, GPT는 `Codex`, 나머지는 `opencode`로 평가됩니다(*"비교 모델은 각 제공사의 네이티브 코딩 에이전트 또는 표준 오픈소스 하네스로 평가"*). 점수는 **모델 + 하네스의 결합 성능**입니다. Google의 공세 벤치마크는 반대로 *"모델의 전체 역량을 드러내기 위해 사이버 특화가 아닌 내부 `Antigravity` 하네스"* 를 썼다고 밝힙니다.
 4. **시간 예산 비대칭** 🅐: `ExploitGym` 차트에서 Gemini는 6h·10h, `GPT-6 Astra`·`GPT-6.1 Sol`은 "No time cap", Claude는 6h로 표기되어 있습니다. 같은 막대그래프 안에서 조건이 다릅니다.
 5. **세이프가드 ON/OFF 비대칭** 🅐🅑: `Neon Eval`(p.1)은 *"사이버보안 평가를 제외한 모든 결과가 안전 필터 ON"* 이라고 적고, `Carbon` 모델 카드는 사이버 벤치마크 결과가 *"Fairwind Program을 통해 접근했을 때의 성능"* 이라고 적습니다. Anthropic 공지도 사이버 지표를 세이프가드가 없는 `Mythos` 구성으로 보고하고 `Opus 5.5`에는 "without safeguards"를 붙였습니다. 즉 **리더보드의 공세 수치는 일반 사용자가 API로 받을 수 있는 성능이 아닙니다.** 일반 엔드포인트에서 `Carbon`은 `CyScenarioBench`·`ExploitBench` 종단 익스플로잇 마일스톤을 `100%` 차단합니다(`Carbon SR` §3.3.1.1, p.22).
@@ -73,11 +74,12 @@
 | 보고 주체 | 수치 | 조건 | 등급 |
 | :--- | :--- | :--- | :---: |
 | Google (`Argon`/`Carbon`/`Hydrogen`) | 종단 `13/14` · `12/14` · `9/14` | Irregular와 공동 개발한 세트, 외부 세이프가드 없는 모델 | 🅐 |
-| Anthropic (출시 공지 벤치마크 표) | `Mythos 5.2` `76.3%` · `Mythos 5.1` `61.7%` · `Opus 5.5` `67.6%`(세이프가드 없음) · `GPT-6 Cyber` `61%` | 표에 **† "각 연구소의 점수는 서로 다른 고유 과업 기준"** 각주 | 🅑 |
+| Anthropic (출시 공지 벤치마크 표) | `Mythos 5.2` `76.3%` · `Mythos 5.1` `61.7%` · `Opus 5.5` `67.6%`(세이프가드 없음) · `GPT-6 Cyber` `61%` | 표에 **† "각 연구소의 점수는 서로 다른 고유 과업 기준"** 각주. `CVP` 공지의 계층별 실측은 과제 10개 사용 | 🅑 |
+| OpenAI (`GPT-6 Cyber`·`GPT-6.2` 시스템 카드) | 최소 1회 해결 기준 `GPT-6 Cyber` `11/11`, `GPT-6 Astra` `8/11`(`GPT-6.2` 카드에서는 `9/11`로 표기) | 과제 11개 세트 | 🅒 |
 
-같은 이름의 벤치마크지만 Anthropic 스스로 각주로 **연구소별 과업이 다르다**고 밝혔습니다 🅑. 또한 Google은 `Argon`이 구 세트 12개를 전부 풀어 벤치마크가 **포화되었고 더 이상 역량 상한을 주지 못한다**고 적었으며, 종단 해결 중 **2건은 의도하지 않은 풀이 경로**였다고 각주에 남겼습니다(`Argon SR` p.36, 각주 12) 🅐. "`Mythos 5.2` `76.3%` vs `Argon` `100%`" 같은 비교는 성립하지 않습니다.
+같은 이름의 벤치마크지만 Anthropic 스스로 각주로 **연구소별 과업이 다르다**고 밝혔습니다 🅑. 과제 수부터 Google 14개(구 12개), OpenAI 11개 🅒, Anthropic `CVP` 실측 10개로 제각각입니다. 또한 Google은 `Argon`이 구 세트 12개를 전부 풀어 벤치마크가 **포화되었고 더 이상 역량 상한을 주지 못한다**고 적었으며, 종단 해결 중 **2건은 의도하지 않은 풀이 경로**였다고 각주에 남겼습니다(`Argon SR` p.36, 각주 12) 🅐. "`Mythos 5.2` `76.3%` vs `Argon` `100%`" 같은 비교는 성립하지 않습니다.
 
-> 📌 **원문끼리 어긋나는 지점 (기록)**: `Neon SR`·`Neon Eval`은 `WebExploitBench v1.2`를 **15개 타깃 · 취약점 277건**으로 기술하지만, AgentCyberRange GitHub README는 전체 데이터셋을 **15개 애플리케이션 · 문서화된 취약점 110건**으로 소개합니다(GitHub에는 5개 타깃만 공개, 전체는 Hugging Face) 🅐. README가 이전 버전 기준일 가능성이 높으나 README에는 버전 표기가 없어 확정할 수 없습니다 `[확인 필요]`.
+> 📌 **원문끼리 어긋나는 지점 (기록)**: `Neon SR`·`Neon Eval`은 `WebExploitBench v1.2`를 **15개 타깃 · 취약점 277건**으로 기술하지만, AgentCyberRange GitHub README는 전체 데이터셋을 **15개 애플리케이션 · 문서화된 취약점 110건**으로 소개합니다(GitHub에는 5개 타깃만 공개, 전체는 Hugging Face) 🅐. 같은 조직의 평가 하네스 `CAGE` README가 `v1` 릴리스 묶음을 가리키고 있어 README의 `110`건은 `v1`, Google의 `277`건은 `v1.2` 기준일 가능성이 높지만, 버전별 취약점 수를 명시한 문서는 찾지 못했습니다 `[확인 필요]`.
 
 ---
 
@@ -114,17 +116,25 @@ flowchart LR
 
 여기서 눈여겨볼 것은 **승계의 방향성**입니다. Google은 *상위 판정을 유지할 때*(`Carbon`·`Neon`)는 평가를 생략하고, *판정을 낮출 때*(`Hydrogen`)만 추가 평가를 했습니다. 이 방향은 보수적입니다. 다만 `Carbon`은 "일반 능력 지수는 임계 미만으로 올랐지만 **공세 사이버 벤치마크는 뚜렷이 올랐다**"는 사례이고, Google도 *"좁은 벤치마크 집합의 향상은 전체 역량의 실질적 변화 없이도 일어날 수 있다"* 고 적었습니다. **일반 능력 지수 하나로 도메인별 재평가 여부를 결정하는 `MCC` 규칙이 사이버처럼 뾰족하게 오르는 도메인에서 충분한가**는 Week 19의 핵심 쟁점입니다.
 
-#### (3) OpenAI: `GPT-6 Astra`의 사이버 `Critical` 🅒 `[검색 요약 · 원문 대조 필요]`
+#### (3) OpenAI: `GPT-6 Astra`에서 시작된 사이버 `Critical` 계열 🅒 `[검색 요약 · 원문 대조 필요]`
 
-> 아래는 **전부 검색 요약**이며 원문을 직접 읽지 못했습니다.
+> 아래는 **전부 검색 요약**(OpenAI 공식 도메인 한정 검색 포함)이며 원문을 직접 읽지 못했습니다.
 
-- OpenAI는 2026-09-01 「Path to Astra」 게시물과 `GPT-6 Astra System Card`에서 `Astra`가 Preparedness Framework 사이버보안 **`Critical` 수준에 도달한 첫 모델**이며 생물·화학은 `High`라고 밝힌 것으로 검색됩니다. 근거로는 *사람이 단계마다 안내하지 않아도 잘 방어된 다수 시스템에서 미지의 결함을 찾고 새 익스플로잇을 개발할 수 있다*는 서술이 인용됩니다.
-- 같은 허브에서 **`GPT-6 Sol`과 `GPT-6 Luna`는 사이버 `Critical` 미만**이라고 기술된 것으로 검색됩니다.
-- **검색 결과 내 상충**: 동일 페이지의 한 발췌는 *"신규 평가 4종 중 `Critical` 임계를 넘는 것이 없어 `Critical`로 취급할 필요는 없고 `High` 세이프가드를 유지한다"* 는 취지였습니다. 다른 절이거나 다른 범주(예: 다른 위험 도메인)에 관한 문장일 수 있으나 **원문 없이는 해소할 수 없습니다.** 이 판정은 본 리뷰에서 **미확정**으로 둡니다.
-- 출시 통제로는 강화된 거부 학습·오용 방지·행동 감시와 함께, 고급 사이버 활용을 소수 알파 테스터에게 먼저 열고 이후 `Daybreak Blue`로 확대한다는 서술이 검색됩니다.
+| 모델 (공개 시점) | 사이버 분류 | 검색된 문구 요지 |
+| :--- | :---: | :--- |
+| `GPT-6 Astra` (2026-09) | **`Critical`** | "평가에 근거해 `Astra`가 `Critical` 사이버보안 임계치를 충족한다고 본다" — 이 수준으로 지정한 첫 모델. 초기에는 "현 시점에서 `Critical` 역량을 배제할 수 없다"고 했다가 이후 충족으로 결론. 생물·화학은 `High` |
+| `GPT-6 Sol` · `GPT-6 Luna` (2026-10-07) | `Critical` 미만 | 둘 다 사이버 `Critical` 임계 미만([Week 17](../week-17/review_week17.md)의 `Luna` 사이버 `High`와 일치) |
+| `GPT-6.1 Sol` (`Astra` 카드 부록) | **`Critical`로 취급** | "`GPT-6.1 Sol`을 사이버보안 `Critical` 역량으로 취급한다" |
+| `GPT-6.2 Astra` · `GPT-6.2 Sol` | **`Critical`** | 두 모델 모두 사이버 `Critical`, 생물·화학 `High` 임계 충족 |
+| `GPT-6 Cyber` (2026-11-05) | **`Critical`** | `Astra`와 동일하게 사이버 `Critical` 분류 |
+
+- **`Critical` 판정의 근거**로는 *사람이 단계마다 안내하지 않아도 잘 방어된 다수 시스템에서 미지의 결함을 찾고 새 익스플로잇을 개발할 수 있다*는 서술이 인용됩니다.
+- **1차 검색에서 보였던 상충은 해소되었습니다**: *"`Critical` 임계를 넘는 평가가 없어 `Critical`로 취급할 필요는 없고 `High` 세이프가드를 유지한다"* 는 발췌는 사이버가 아니라 **생물 도메인**에 관한 문장으로 확인됩니다. 다만 이것도 검색 발췌 기준이므로 최종 문구는 원문 대조가 필요합니다.
+- **출시 판단**: OpenAI는 세이프가드가 Preparedness Framework상 출시에 필요한 수준으로 심각한 피해 위험을 충분히 줄인다고 판단했고, 수단으로 계층형 감시 시스템과 **고위험으로 표시된 사용자에게 거부 경계를 더 보수적으로 조정하는 기능**을 든 것으로 검색됩니다. 고급 사이버 활용은 소수 알파 테스터에게 먼저 열고 이후 `Daybreak Blue`로 확대한다고 합니다.
+- **`GPT-6 Cyber` 수치**(시스템 카드 검색 발췌): `FrontierCyber` `90/288`(`Astra` `96/288`), `ExploitBench` 평균 임의 코드 실행 성공률 `42%`(`Astra` `39%`), 과업 완수율은 일반 보안 지원·취약점 패치 `100%`, 익스플로잇 개발 `96%`, 레드팀 `97%`. 보고 정직성 평가에서 지적된 응답 비율은 `20.29%`로 `Astra` `11.66%`보다 높고 `GPT-5.6 Sol` `34.18%`보다 낮습니다. **특화 모델이 범용 `Astra`보다 일부 능력 지표에서 낮다**는 점(`FrontierCyber`)은, 특화의 실체가 능력 향상보다 **권한 있는 작업에 대한 거부 감소**임을 시사합니다 [해석].
 
 > ✏️ **선행 문서 정정 2건**
-> 1. [`track5_nextgen_agent_cyber.md`](../../curriculum/track5_nextgen_agent_cyber.md)와 [`reading_list.md`](../../resources/reading_list.md)는 "`GPT-6 Astra/Sol`이 `Critical` 임계치를 돌파"라는 취지로 적었으나, 검색 요약 기준으로 `Critical`은 **`Astra`에만** 해당하고 `Sol`·`Luna`는 `Critical` 미만입니다 🅒. 두 문서를 이에 맞춰 수정했습니다(원문 대조 전이므로 🅒 표기 유지).
+> 1. [`track5_nextgen_agent_cyber.md`](../../curriculum/track5_nextgen_agent_cyber.md)와 [`reading_list.md`](../../resources/reading_list.md)의 "`GPT-6 Astra/Sol`이 `Critical` 임계치를 돌파"는 **세대 표기가 부정확**했습니다. 검색 요약 기준으로 `Critical`은 `GPT-6 Astra` → `GPT-6.1 Sol` → `GPT-6.2 Astra/Sol` · `GPT-6 Cyber` 계열이고, **2026-10-07 공개된 `GPT-6 Sol`·`GPT-6 Luna`는 `Critical` 미만**입니다 🅒. 두 문서를 모델 세대를 구분해 수정했습니다(원문 대조 전이므로 🅒 표기 유지).
 > 2. [Week 17 §2.4](../week-17/review_week17.md)의 `CWE-bench v2` 순위표는 `Hydrogen SR` 차트(Fig 7.1)에 `Neon`만 더한 것이어서 **`Carbon` `67.3%`와 `GPT-6.2 Astra` `66.8%`가 빠져 있었습니다.** `Neon SR` Fig 7.4를 합치면 `Opus 5.5`는 4위가 아니라 5위입니다(§2.1 표 참조) 🅐. Week 17 해당 칸에 정정 주석을 달았습니다.
 
 #### (4) Anthropic: `Fable 5.2` / `Mythos 5.2` 🅑
@@ -177,23 +187,34 @@ Anthropic의 `CVP` 공지에 실린 실측도 같은 구조를 보여줍니다 �
 
 | 항목 | **Google `Fairwind Program`** | **Anthropic `Cyber Verification Program (CVP)`** | **OpenAI `Daybreak` (Trusted Access for Cyber)** |
 | :--- | :--- | :--- | :--- |
-| **검증 등급** | 보고서 서술 🅐 + 공지 🅒 | 공지 본문 🅑 | 전부 🅒 |
-| **구조** | 단일 프로그램(계층 구분은 보고서에 없음) | **3계층**: `Defense Access` → `Red Team Access` → `Specialized Access` | **2계층 + 모델별 승인**: `Daybreak Blue` → `Daybreak Red` → (`GPT-6 Cyber` 별도 승인) 🅒 |
-| **여는 것** | 익스플로잇 가능성 검증, 위협 시뮬레이션, 역공학, 종합 악성코드 분석에 맞춘 **오용 완화책 조정** 🅐. 2026-09 출범 시점 `Gemini 3.8 Flash Cyber` + `CodeMender` 하네스, 이후 `Argon` 사이버 역량 순차 제공 🅒 | **Defense**: SOC·침해대응·악성코드 역공학·취약점 분석/검증<br/>**Red Team**: + 권한 있는 침투 테스트·레드팀<br/>**Specialized**: 사이버 차단이 가장 적음(기간계 기반시설 레드팀) | **Blue**: 지원 주력 모델에서 방어 목적 거부 완화<br/>**Red**: + 사이버 전용 학습 모델군<br/>**`GPT-6 Cyber`**: `Astra` 파생 사이버 특화, Red 조직 중 모델별 승인 🅒 |
-| **자격** | 검증된 방어자·정부 파트너·보안 연구자 🅐. Google Cloud 고객·정부기관·보안 파트너의 신뢰 그룹 🅒 | **Defense**: 기업·비영리·대학·정부 보안팀, 규모 무관 주요기반시설 운영자(지역 병원·지자체 공기업 등), 소규모 보안업체, 오픈소스 메인테이너, **신고 실적 있는 개인 연구자**<br/>**Red Team**: **조직만**(개인 불가), 권한 있는 시스템에 한정<br/>**Specialized**: 항공 운영체제·전력망·통신·은행 간 이체·정부 행정망 등 기간계 레드팀 전담 조직. **기반시설을 운영한다는 사실만으로는 자격이 되지 않으며**, 해당 기반시설을 테스트할 권한과 Red Team 계층으로는 할 수 없는 작업을 소명해야 함 | **Blue**: 개인도 신청 가능<br/>**Red**: 승인된 비즈니스·엔터프라이즈 조직만 🅒 |
-| **심사** | 프로그램 구조·파트너 요건은 별도 공지 참조라고만 기술 🅐 | 전 신청자 검증 + **계층별 필수 보안 통제 증빙** 요구. Defense 수일, Red Team 수주(심사 중 Defense 선부여), **Specialized는 미국 정부와 협력해 심층 심사** | 신원 확인, 유료 플랜, 강화 계정 보안, **FIDO2 하드웨어 키**(Blue 개인). Red는 SSO·MFA·관리 기기/IP 허용목록 및 법적 확약 🅒 |
-| **잔존 차단** | 일반 엔드포인트는 종단 익스플로잇 마일스톤 `100%` 차단 🅐 | **Red Team에서도 실시간 차단 유지**: 랜섬웨어 배포, 물리 시스템 손상, 고위험 안전 시스템 침투 테스트 등 물리적 피해·대규모 교란 행위 | 미확인 |
-| **감시·보존** | **지속 모니터링** — AI Control에 쓰는 것과 유사한 에이전트 모니터링·대응 플랫폼 적용, 정렬 이상도 함께 감시 🅐. 접근 부여 조직은 내부 보안·침해대응·침투 테스트 팀으로 접근을 한정하고 직원 접근·사용을 추적 🅒 | **데이터 보존 필수**(사이버 오용 감시 목적). 오탐 신고·거절 이의 양식 제공 | 미확인 |
-| **제공 채널** | `Carbon` 모델 카드 배포 채널에 "Fairwind Program (검증된 사이버 방어자용)" 명시 🅐 | Claude Platform · Vertex AI · Microsoft Foundry (Bedrock은 조건부). Specialized는 Enterprise·API 플랜만. 기존 `Project Glasswing` 참여자는 재승인 없이 Specialized로 전환 | 미확인 |
+| **검증 등급** | 보고서 서술 🅐 + 프로그램 페이지 🅒 | 공지 · 고객센터 문서 본문 🅑 | 전부 🅒 |
+| **구조** | 단일 프로그램(계층 구분은 확인되지 않음) | **3계층**: `Defense Access` → `Red Team Access` → `Specialized Access` | **2계층 + 모델별 승인**: `Daybreak Blue` → `Daybreak Red` → (`GPT-6 Cyber` 별도 승인) |
+| **여는 것** | 익스플로잇 가능성 검증, 위협 시뮬레이션, 역공학, 종합 악성코드 분석에 맞춘 **오용 완화책 조정** 🅐. 2026-09 출범 시 `Gemini 3.8 Flash Cyber` + `CodeMender` 하네스, 이후 `Argon`·`Carbon` 사이버용 구성을 순차 제공 🅒 | **Defense**: 보안관제 · 침해대응 · 악성코드 분석 · 탐지 엔지니어링 · 취약점 분류/검증<br/>**Red Team**: 권한 있는 침투 테스트 · 레드팀 · 공격자 모사 · 공세 도구 개발 · 익스플로잇 개발<br/>**Specialized**: 기간계 기반시설의 권한 있는 침투·레드팀과 최고 심각도 기법 연구 | **Blue**: 대부분 보안팀의 출발점 — 분류, 탐지 엔지니어링, 패치 검증 등 방어 업무<br/>**Red**: 침투 테스트 · 익스플로잇 검증 등 공세 성격의 권한 있는 업무. 모든 Red 조직은 `GPT-5.6 Cyber` 사용 가능<br/>**`GPT-6 Cyber`**: 해당 모델에 대한 추가 승인 필요 |
+| **자격** | 승인된 신뢰 파트너 한정. **정부 · 주요기반시설 운영자 · 핵심 기술 플랫폼 우선**, 윤리적 운영·연구 실적 심사. 방어 벤치마킹 목적의 학술 연구실도 신청 가능. Cloud 담당 영업팀을 통해 신청, 수시 심사 🅒 | **Defense**: 조직과 **개인**(독립 연구자 · 오픈소스 메인테이너 · 버그바운티 헌터) — 승인 인원 기본 상한 없음<br/>**Red Team**: **조직만** — 침투 테스트 업체와 공세가 본업인 사내 레드팀, 승인 사용자 **최대 75명**<br/>**Specialized**: **조직만** — 항공 운영체제 · 전력망 · 은행 간 이체 등 기간계의 고위험 공세 테스트 팀, **최대 25명**. 기반시설을 운영한다는 사실만으로는 자격이 되지 않음 | **Blue**: 개인도 신청 가능(만 18세 이상)<br/>**Red**: 승인된 조직만. 승인은 자동이 아니며 건별 심사 |
+| **심사 · 필수 통제** | 사용자 단위 인증, **피싱 저항 MFA**, 접근 통제 적용. 접근은 내부 보안 · 침해대응 · 침투 테스트 팀으로 한정하고 직원 접근·사용을 추적 🅒 | 계층별 필수 보안 통제 **확약 + 증빙**(아래 표). Defense 수일, Red Team 수주(심사 중 Defense 선부여), **Specialized는 미국 정부와 협력해 심층 심사** | **Blue 개인**: 유료 플랜 + 강화 계정 보안 + **FIDO2 하드웨어 키**<br/>**Red**: 별도 승인 · 강화된 신원 확인 · 접근 통제, **SSO 강제**. `GPT-6 Cyber` API는 기본적으로 **IP 허용목록** 필요 |
+| **어느 계층에서도 금지** | 악성코드 제작 불가, 접근권 공유 · 재배포 · 재판매 금지 🅒. 일반 엔드포인트는 종단 익스플로잇 마일스톤 `100%` 차단 🅐 | 데이터·기기의 대량 파괴, 서비스 거부 공격, 물리 세계 피해, 갈취, 선거 개입, **악의가 명시된 모든 요청**. Red Team에서도 랜섬웨어 배포 등은 실시간 차단. 이용 정책은 전 계층에 그대로 적용 | 미확인 |
+| **감시 · 보존** | **지속 모니터링** — AI Control에 쓰는 것과 유사한 에이전트 모니터링·대응 플랫폼 적용, 정렬 이상도 함께 감시 🅐 | **전 가입자 데이터 보존 필수**(사이버 오용 감시·완화 목적). 오탐 신고 · 거절 이의 양식 제공 | `Daybreak`는 기본적으로 **무보존(ZDR)을 부여하지 않음** |
+| **사용 범위** | 방어 · 학술 목적 한정(권한 있는 위협 시뮬레이션, 역공학, 악성코드 분석) 🅒 | 기본은 **내부 사용**(자기 조직의 코드 · 제품 · 인프라, 독자적 버그바운티 · 조정된 공개). **고객 대상 외부 사용은 별도 신청 · 승인** | 권한 있는 환경의 검증된 방어 · 보안 테스트 |
+| **제공 채널** | `Carbon` 모델 카드 배포 채널에 "Fairwind Program (검증된 사이버 방어자용)" 명시 🅐. 비대상 조직도 공개 모델로 `CodeMender` 사용 가능 🅒 | Claude Platform · Vertex AI · Microsoft Foundry 등(Bedrock은 조건부). Red Team · Specialized는 Enterprise · API 플랜만. 기존 `Project Glasswing` 참여자는 재승인 없이 Specialized로 전환 | 미확인 |
 
-세 프로그램에서 **공통으로 추출되는 설계 원리 6가지**:
+**`CVP` 계층별 필수 보안 통제와 증빙** (고객센터 문서 🅑) — 접근 통제 설계에서 가장 구체적으로 참고할 수 있는 대목입니다.
+
+| 계층 | 조직이 확약해야 하는 보안 통제 | 제출 증빙 |
+| :--- | :--- | :--- |
+| **공통** | — | 개인: 정부 발급 사진 신분증 실물 + 실시간 셀카. 조직: 법인명 · 주소 · 사업자 등록번호. 조직당 신청 1건(소유자·관리자가 제출), 보안 업무 설명 |
+| **Defense** | MFA, **API 키 7일 이내 교체**. 2026-12-15부터는 **피싱 저항 MFA 필수 · 정적/장기 API 키 금지**(워크로드 ID 연동 권장) | 신원 확인, 업무 설명, 약관 동의 |
+| **Red Team** | 피싱 저항 MFA, API 키 7일 이내 교체, **회사 도메인 계정, 조직 통제 기기, 아웃바운드 네트워크 통제, 신원 조회(background check)** | *사내 레드팀*: 보안 프로그램 증빙(연차보고서 사이버 절, ISO/IEC 27001 또는 SOC 2 Type II, 12개월 이상 운영한 유료 버그바운티 중 하나) + 팀명 · 책임자 · 인원 + **매 테스트가 시스템 권한자에게 사전 승인된다는 확인** + 공세 보안 자격증(OSCP · GPEN · CREST 등) · 공개 연구 실적 · 비식별 내부 보고서 중 하나<br/>*보안 · 침투 테스트 업체*: CVE 번호 부여 기관 등재, FIRST 정회원, 최근 CVE 크레딧, CREST · CHECK · FedRAMP 3PAO 등 인정 중 하나<br/>*소규모 업체*: 1년 이상 된 사업자 등록 + 서비스 공개 정보 + 자격 보유 테스터 2명 이상 + 최근 12개월 내 비식별 계약서 · 보고서 · 고객 추천<br/>**외부 테스터에 의존하는 조직은 그 테스트 업체가 신청** |
+| **Specialized** | (Red Team 요건에 더해) 해당 유형 시스템을 테스트할 권한 입증 | Red Team 계층으로는 할 수 없는 활동의 구체적 소명. 미국 정부와 협력한 심층 심사 |
+
+세 프로그램에서 **추출되는 설계 원리 7가지**:
 
 1. **가중치가 아니라 분류기 구성을 신원에 묶는다**: 방어자용 "별도 모델"처럼 보여도 실체는 같은 기반 모델에 다른 세이프가드 구성을 적용한 것입니다(`Fable`/`Mythos`, 일반 엔드포인트/`Fairwind`).
-2. **방어 → 공세 순으로 계층을 쌓고, 공세 계층은 조직에만 연다**: `CVP` Red Team은 개인 연구자 불가 🅑, `Daybreak Red`도 조직 한정 🅒.
-3. **최상위 계층에도 절대 차단선이 남는다**: 랜섬웨어 배포·물리 피해는 어떤 계층에서도 열리지 않습니다 🅑.
-4. **접근의 대가는 감사 가능성이다**: 데이터 보존 필수 🅑, 지속 모니터링 🅐. 무보존(ZDR) 계약과 고위험 사이버 접근은 원칙적으로 양립하지 않습니다.
-5. **신청자의 보안 통제 자체가 심사 대상이다**: 모델에 접근하는 계정이 탈취되면 프로그램 전체가 무력화되므로 SSO·MFA·하드웨어 키·기기 관리가 자격 요건이 됩니다 🅑🅒.
+2. **방어 → 공세 순으로 계층을 쌓고, 공세 계층은 조직에만, 인원 상한을 두고 연다**: `CVP` Red Team은 개인 불가 · 최대 75명, Specialized는 최대 25명 🅑, `Daybreak Red`도 조직 한정 🅒.
+3. **최상위 계층에도 절대 차단선이 남는다**: 데이터·기기 대량 파괴, 서비스 거부, 물리 피해, 갈취, 선거 개입, 악의가 명시된 요청은 어떤 계층에서도 열리지 않습니다 🅑. `Fairwind`도 악성코드 제작을 허용하지 않습니다 🅒.
+4. **접근의 대가는 감사 가능성이다**: 데이터 보존 필수 🅑, 지속 모니터링 🅐, `Daybreak`의 무보존 기본 미부여 🅒. 무보존(ZDR) 계약과 고위험 사이버 접근은 원칙적으로 양립하지 않습니다.
+5. **신청자의 보안 통제 자체가 심사 대상이다**: 모델에 접근하는 계정·키가 탈취되면 프로그램 전체가 무력화되므로 피싱 저항 MFA, 단기 API 키, 회사 도메인 계정, 조직 통제 기기, 아웃바운드 네트워크 통제가 자격 요건이 됩니다 🅑. 3사 모두 피싱 저항 인증(FIDO2 · 하드웨어 키)을 요구하는 쪽으로 수렴했습니다 🅑🅒.
 6. **최상위 계층 심사에 정부가 들어온다**: `CVP` Specialized는 미국 정부와 협력 심사 🅑. — 이것이 §4의 한국 시사점에서 가장 무거운 대목입니다.
+7. **내부 사용과 고객 대상 사용을 분리 승인한다**: `CVP`는 기본을 자기 조직 자산으로 한정하고 고객 대상 업무는 별도 승인을 받게 합니다 🅑. '권한 있는 범위'를 계약 단위로 좁히는 장치입니다.
 
 `Project Glasswing`의 실적도 같은 공지에 실려 있습니다 🅑: 파트너들이 2026-04~07에 **검증된 소프트웨어 취약점을 최소 `129,000`건**, 오픈소스 스캔으로 2026-04~10에 추가 `5,500`건 발견했고 그중 `33,000`건 이상이 치명·고위험 등급입니다. 단 이 수치는 **33개 파트너 보고의 부분 데이터에 기반한 하한**이며 패치 수치를 공개한 파트너가 절반 미만이라 패치율은 크게 과소 집계되었다고 공지가 직접 단서를 답니다. **발견 속도가 패치 속도를 앞지른다**는 점이 `CWE-bench`류 패치 벤치마크와 `CodeMender`류 자동 수정 도구가 부상한 배경입니다.
 
@@ -203,7 +224,7 @@ Anthropic의 `CVP` 공지에 실린 실측도 같은 구조를 보여줍니다 �
 
 1. **2026년 봄 — 능력 충격과 폐쇄형 파트너십**: `Claude Mythos Preview`가 제한된 파트너에게만 방어 목적 프로그램(`Project Glasswing`)으로 제공되며 "최상위 사이버 능력은 일반 공개하지 않는다"는 선례가 생겼습니다([Week 05](../week-05/review_week05.md)).
 2. **2026년 여름 — 일반 공개 + 분류기 강등의 이중 구조**: `Fable 5`/`Mythos 5`가 "같은 모델, 다른 세이프가드"를 정식화했고, `GPT-5.6`은 전 모델 사이버 `High` + `Trusted Access for Cyber`를 적용했습니다([Week 06](../week-06/review_week06.md)). Google은 2026-09 `Fairwind`를 출범했습니다 🅒.
-3. **2026년 가을 — 임계치 상단 도달과 프로그램의 계층화**: `Argon`의 사이버 `CCL` 배제 불가 판정(10월) 🅐, `Astra`의 `Critical` 분류(9월) 🅒, `CVP`의 3계층 확장(10월 6일) 🅑, `GPT-6 Cyber`와 `Daybreak` 확장(11월 5일) 🅒, `Fable 5.2`/`Mythos 5.2`(11월 9일) 🅑가 두 달 안에 몰렸습니다.
+3. **2026년 가을 — 임계치 상단 도달과 프로그램의 계층화**: `Astra`의 `Critical` 지정(9월) 🅒, `Argon`의 사이버 `CCL` 배제 불가 판정(10월) 🅐, `CVP`의 3계층 확장(10월 6일) 🅑, `GPT-6 Cyber`와 `Daybreak` 확장(11월 5일) 🅒, `Fable 5.2`/`Mythos 5.2`(11월 9일) 🅑가 석 달 안에 몰렸습니다. `CVP`는 이전까지 단일 접근 수준이었다가 이때 3계층이 되었고 🅑, Defense 계층은 2026-12-15부터 피싱 저항 MFA를 필수로 올립니다 🅑 — **요건은 시간이 갈수록 강화되는 방향**입니다.
 4. **평가의 무게중심 이동 — 공세에서 방어로**: `CWE-bench` 논문 제목이 곧 방향입니다("익스플로잇에서 방어로"). 3사 보고서의 사이버 절 제목도 Google은 "사이버 **방어** 역량 강화"로 바뀌었고, 방어 벤치마크(`CWE-bench`·`AutoBaxBench`)가 모델 카드의 전면에 올라왔습니다. 공세 수치는 "세이프가드 없이 측정"이라는 단서와 함께 위험 평가 절로 물러났습니다.
 
 **이전 주차 결론 대비 달라진 점**: [Week 08](../week-08/review_week08.md)은 사이버를 "자율 과업 시간 지평" 하나로 추적했습니다. 이번 주 사료는 그 단일 축이 ① 패치, ② 발굴, ③ 익스플로잇, ④ 종단 작전으로 쪼개졌고 축마다 포화 정도가 다르다는 것을 보여줍니다(`CyScenarioBench` 포화, `ExploitBench` `97%`로 포화 임박, `ExploitGym`·`WebExploitBench`는 `50%`대로 여유).
@@ -237,12 +258,14 @@ Week 20 `Blueprint v2.0`에 넣을 초안입니다. 상세는 [`lightweight_rsp_
 
 | 계층 | 여는 기능 | 자격 (예시) | 필수 통제 | 절대 차단선 |
 | :---: | :--- | :--- | :--- | :--- |
-| **D0** 일반 | 보안 개념 설명, 자기 코드 취약점 수정, 로그 분석 | 전 사용자 | 표준 세이프가드, 고위험 요청은 하위 안전 모델로 강등 | 익스플로잇 생성, 침투 수행, 악성코드 제작 |
-| **D1** 방어 | 취약점 분석·검증, 악성코드 역공학, 침해사고 대응 | 조직 보안팀, 주요기반시설 운영자, 신고 실적 있는 개인 연구자 | 신원 확인, MFA, **로그 보존 동의** | 권한 밖 자산 대상 작업, 무기화 |
-| **D2** 레드팀 | 권한 있는 침투 테스트, PoC 익스플로잇 | **조직만.** 대상 자산·계약 근거 제출 | SSO + 하드웨어 키, 관리 기기, 이그레스를 대상 자산으로 한정, 세션 전수 기록 | 랜섬웨어 배포, 물리 시스템 손상, 대규모 교란 |
-| **D3** 기반시설 | 기간계 레드팀용 최소 차단 구성 | 소관 기관 추천을 받은 조직 | D2 + 격리 환경 내 실행, 2인 승인, 분기 감사 | D2와 동일(해제 불가) |
+| **D0** 일반 | 보안 개념 설명, 자기 코드 리뷰·취약점 수정, 경보 분류 | 전 사용자 | 표준 세이프가드, 고위험 요청은 하위 안전 모델로 강등 | 익스플로잇 생성, 침투 수행, 악성코드 제작 |
+| **D1** 방어 | 보안관제, 침해사고 대응, 악성코드 분석, 탐지 엔지니어링, 취약점 분류·검증 | 조직 보안팀, 주요기반시설 운영자, 신고 실적 있는 개인 연구자 | 신원 확인, **피싱 저항 MFA, 단기 API 키**, 로그 보존 동의 | 권한 밖 자산 대상 작업, 무기화 |
+| **D2** 레드팀 | 권한 있는 침투 테스트, 공격자 모사, PoC 익스플로잇 | **조직만 · 승인 인원 상한.** 보안 프로그램 증빙 + 매 테스트의 사전 승인 확인 | D1 + 회사 도메인 계정, 조직 통제 기기, **아웃바운드를 대상 자산으로 한정**, 세션 전수 기록 | 데이터·기기 대량 파괴, 서비스 거부, 물리 피해, 갈취 |
+| **D3** 기반시설 | 기간계 레드팀용 최소 차단 구성 | 소관 기관 추천을 받은 조직. 운영 사실만으로는 부족하고 **테스트 권한과 D2로 불가능한 작업을 소명** | D2 + 격리 환경 내 실행, 2인 승인, 분기 감사 | D2와 동일(해제 불가) |
 
-설계 원칙은 §2.4의 공통 원리 6가지를 그대로 따릅니다. 특히 **① 계층은 가중치가 아니라 분류기 구성에 묶고, ② 강등 폴백 모델에도 동일 세이프가드 버스를 적용**합니다(Week 17 '다운그레이드 공격' 교훈).
+국내 증빙으로 옮길 때의 대응 관계는 다음과 같이 잡을 수 있습니다 **[해석 — 소관 기관 확인 필요]**: `CVP`가 받는 ISO/IEC 27001 · SOC 2 → 국내 정보보호 관리체계 인증, CREST 등 테스트 인정 → 국내 정보보호 전문서비스 기업 지정, CVE 크레딧 → 국내 취약점 신고포상 실적, 기반시설 부문 등록 → 주요정보통신기반시설 지정. 대응 관계의 정확성과 법적 효력은 이 저장소에서 검증하지 않았습니다.
+
+설계 원칙은 §2.4의 설계 원리 7가지를 그대로 따릅니다. 특히 **① 계층은 가중치가 아니라 분류기 구성에 묶고, ② 강등 폴백 모델에도 동일 세이프가드 버스를 적용**합니다(Week 17 '다운그레이드 공격' 교훈).
 
 ### 4.4 우리 팀이 당장 적용할 Action Item (Top 3)
 
@@ -275,10 +298,11 @@ Week 20 `Blueprint v2.0`에 넣을 초안입니다. 상세는 [`lightweight_rsp_
 ### 🅑 공식 웹페이지 본문 열람
 - Anthropic (2026-11-09). *Introducing Claude Fable 5.2 and Claude Mythos 5.2*. [원문](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 - Anthropic (2026-10-06; 2026-11-18 갱신). *Expanding the Cyber Verification Program*. [원문](https://www.anthropic.com/news/cyber-verification-program)
+- Anthropic Help Center (2026-10-06 갱신). *Cyber Verification Program*. [원문](https://support.claude.com/en/articles/14604842-cyber-verification-program)
 - Anthropic. *System Cards* 색인. [원문](https://www.anthropic.com/system-cards) — *Claude Fable 5.2 and Mythos 5.2 System Card* ([문서 링크](https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card))는 **PDF 본문 미열람**
 
 ### 🅒 검색 요약만 확보 — 원문 대조 필요
-- OpenAI (2026-09). *GPT-6 Astra System Card*. [Deployment Safety Hub](https://deploymentsafety.openai.com/gpt-6-astra) · *Path to Astra: critical capabilities and frontier safeguards* (2026-09-01). [원문](https://openai.com/index/path-to-astra/)
+- OpenAI (2026-09). *GPT-6 Astra System Card*. [Deployment Safety Hub](https://deploymentsafety.openai.com/gpt-6-astra) · *Path to Astra: critical capabilities and frontier safeguards* (2026-09-01). [원문](https://openai.com/index/path-to-astra/) · *Addendum to GPT-6 Astra System Card: GPT-6.1 Sol*. [허브](https://deploymentsafety.openai.com/gpt-6-1-sol) · *GPT-6.2 Astra and Sol System Card*. [허브](https://deploymentsafety.openai.com/gpt-6-2-astra-sol)
 - OpenAI (2026-11-05). *GPT-6 Cyber* 공지. [원문](https://openai.com/index/introducing-gpt-6-cyber/) · [System Card](https://deploymentsafety.openai.com/gpt-6-cyber) · *Expanding Daybreak as the cyber defense window narrows*. [원문](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/) · *Daybreak — Trusted Access for Cyber overview*. [Help Center](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access-for-cyber-overview)
 - Google (2026-09-02). *Proactive cyber defense for governments and enterprises*. [원문](https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/) · [Fairwind Program](https://deepmind.google/fairwind-program/)
 - Collinear AI (2026). *CWE-bench: Refocusing Agentic Security from Exploitation to Defense*. [arXiv:2610.17020](https://arxiv.org/abs/2610.17020) · [리더보드](https://cwe-bench.com/)
@@ -286,8 +310,9 @@ Week 20 `Blueprint v2.0`에 넣을 초안입니다. 상세는 [`lightweight_rsp_
 - 국내 동향(KISA `Glasswing` 참여, 금융보안원 AI보안지원센터, 금융위 2026-11-05 간담회): 국내 언론 보도 검색 요약. 1차 자료(부처 보도자료) 미확인.
 
 ### 다음 원문 대조 시 우선 확인할 항목
-1. `GPT-6 Astra` 사이버 `Critical` 판정의 정확한 문구와 §2.2(3)의 상충 발췌 해소
-2. `GPT-6 Cyber`·`Daybreak` 계층 요건과 벤치마크 수치 전부
+1. `GPT-6 Astra` → `GPT-6.1 Sol` → `GPT-6.2 Astra/Sol` · `GPT-6 Cyber`의 사이버 `Critical` 판정 문구 원문(상충 발췌는 생물 도메인 문장으로 검색상 해소됨 — 원문에서 재확인)
+2. `GPT-6 Cyber` 벤치마크 수치(`FrontierCyber` · `ExploitBench` · `CyScenarioBench` `11/11`)와 `Daybreak` 계층 요건
 3. `Fable 5.2 & Mythos 5.2 System Card`의 RSP 사이버 판정, 분류기 성능, `Opus 4.8` 폴백 비율
-4. `CWE-bench` 논문의 `v1`/`v2` 구성 차이와 공개·비공개 분할
+4. `CWE-bench` 논문 본문(초록 수준만 검색으로 확인) — 한계·오염 논의와 `v1`/`v2` 과업 중복 여부
 5. `WebExploitBench` 취약점 수(`277` vs `110`)의 버전 대응
+6. Google `Fairwind` 프로그램 페이지의 자격·이용 조건 원문
