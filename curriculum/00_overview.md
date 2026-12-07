@@ -26,7 +26,7 @@
 | **Week 16** | Track 4 (Synthesis) | 종합 회고 & '한국형 독자 모델을 위한 AI Safety Blueprint v1.0' 작성 | 전체 15주차 분석 내용 집약 및 기업/연구소 배포용 체크리스트 확정 | 🔵 실전 |
 | **Week 17** | Track 5 (Next-Gen IPI) | `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 해부 | `Gemini 4` Model Cards & Safety Reports (`Carbon 94p`·`Hydrogen 78p`), `Opus 5.5 SC`, `GPT-6 Luna` | 🔵 실전 |
 | **Week 18** | Track 5 (Cyber & Dual-Track) | 공세·방어 사이버 벤치마크 분화 & 3사 '검증된 방어자' 접근 거버넌스 | `Fable/Mythos 5.2 SC (264p)` · `CVP` · `Claude Security`, `GPT-6 Astra/6.2/Cyber` · `Daybreak/PSP`, `Gemini 4 Neon SR (74p)` · `Fairwind` · `CodeMender`, `CWE-bench v2` (`arXiv:2610.17020`), `WebExploitBench` | 🔴 중고급 |
-| **Week 19** | Track 5 (Control & Inheritance) | 평가 상속(`MCC`)의 함정과 Control 감시가능성 재검증 | `Gemini 4 Argon (217p)` & `Carbon` Control 섹션, Redwood Research 비판문 (2026-11) | 🔴 고급 |
+| **Week 19** | Track 5 (Control & Inheritance) | 평가 상속(`MCC`)의 함정과 Control 감시가능성 재검증 | `Gemini 4 Argon (217p)·Carbon (94p)·Hydrogen (78p)·Neon (74p)`, `GDM AI Control Roadmap (arXiv:2607.13087)`, Redwood Research 비판문 (`2026-11-16`), `LinuxArena (arXiv:2604.15384)`, `GPT-6.2 SC` · `Fable 5.2 SC` Control 절 | 🔴 고급 |
 | **Week 20** | Track 5 (Synthesis v2.0) | Phase 5 총정리 & '한국형 독자 모델 AI Safety Blueprint v2.0' 개정 | 오케스트레이터-실행기 안전 스택, SUT 비교 규율, `K-Defender` 예외 트랙 및 30대 게이트 `v2.0` | 🔵 실전 |
 
 ---

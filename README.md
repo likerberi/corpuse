@@ -95,7 +95,7 @@ flowchart TD
 | Week 16 | 총정리 & 한국형 파운데이션 모델 Safety Blueprint v1.0 작성 (Safety Case · 30대 출시 체크리스트 확정) | 2026-11-23 | ✅ 완료 | [review_week16.md](reviews/week-16/review_week16.md) |
 | Week 17 | **[Phase 5 개막]** `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 공학적 해부 (`Opus 5.5`·`Fable 5.2`·`GPT-6 Luna` 원문 교차 검증) | 2026-11-24 | ✅ 완료 | [review_week17.md](reviews/week-17/review_week17.md) |
 | Week 18 | 공세·방어 사이버 벤치마크 분화(`CWE-bench v2`·`WebExploitBench`·`CyScenarioBench`) & 3사 '검증된 방어자'(`Fairwind`·`CVP`·`Daybreak`) 거버넌스 | 2026-11-30 | ✅ 완료 | [review_week18.md](reviews/week-18/review_week18.md) |
-| Week 19 | 선행 평가 상속(`MCC`)의 실전 한계와 Control 감시가능성 논쟁 (`Gemini 4 Argon→Carbon→Neon` & Redwood 비판) | 예정 | ⏳ 예정 | — |
+| Week 19 | 선행 평가 상속(`MCC`)의 실전 한계와 Control 감시가능성 논쟁 (`Gemini 4 Argon→Carbon→Hydrogen→Neon` · Redwood 비판 · 3사 교차 검증) | 2026-12-07 | ✅ 완료 | [review_week19.md](reviews/week-19/review_week19.md) |
 | Week 20 | Phase 5 총정리 & 한국형 파운데이션 모델 Safety Blueprint `v2.0` 확정 (오케스트레이터-실행기 안전 스택 & `K-Defender` 트랙) | 예정 | ⏳ 예정 | — |
 
 > 🏁 **Season 1 (16주) 완결 및 Phase 5 (Week 17~20, Season 2) 개막 (2026-11-24~)**: Track 1~4 전 과정 완결본인 **[`resources/sovereign_ai_safety_blueprint.md`](resources/sovereign_ai_safety_blueprint.md) (`v1.0`)** 위에, 2026년 가을 출시된 차세대 프론티어 모델군(`Gemini 4 Carbon/Neon/Hydrogen`, `Claude Opus 5.5 / Fable 5.2`, `GPT-6 Astra/Sol/Luna`)의 에이전트·사이버 보안 실증과 통제 평가 논쟁을 4주간 추가 검증하여 `Blueprint v2.0`으로 고도화합니다.
@@ -185,18 +185,21 @@ corpuse/
 │   ├── week-17/                       # 17주차 [Phase 5 개막]: Gemini 4 Neon·Hydrogen & Gray Swan IPI 0.0% 해부 (완료)
 │   │   ├── README.md
 │   │   └── review_week17.md
-│   └── week-18/                       # 18주차: 공세·방어 사이버 벤치마크 3축 & 3사 검증된 방어자 거버넌스 (완료)
+│   ├── week-18/                       # 18주차: 공세·방어 사이버 벤치마크 3축 & 3사 검증된 방어자 거버넌스 (완료)
+│   │   ├── README.md
+│   │   └── review_week18.md
+│   └── week-19/                       # 19주차: 평가 상속(MCC)의 실전 한계 & Control 감시가능성 논쟁 (완료)
 │       ├── README.md
-│       └── review_week18.md
+│       └── review_week19.md
 └── resources/
     ├── sovereign_ai_safety_blueprint.md # [마스터 문서] 한국형 독자 파운데이션 모델 종합 AI Safety Blueprint v1.0 (P0~P5 · 30대 출시 체크리스트)
     ├── reading_list.md                # 앤트로픽/오픈AI/딥마인드/블루닷/국내 법제 공식 링크 모음 (전수 검증 완료)
     ├── lightweight_rsp_blueprint.md   # 한국형 소버린 AI를 위한 경량 RSP & 비상 거버넌스 블루프린트 (Week 18 현행화: S-Scorecard 사이버 3축 & K-Defender)
     ├── incident_runbook.md            # 회수–재배포 인시던트 런북 (탐지→채점→차단→핫픽스/가중치롤백 분기→재배포→공개보고)
-    ├── reasoning_cot_safety_guide.md  # 소버린 AI를 위한 CoT 추론 안전 모니터링 & 가드레일 실전 가이드 (+ §6 감시가능성 보존 · §7 화이트박스 프로브/SAE/NLA 결합)
-    ├── frontier_eval_playbook.md      # 프론티어 위험 평가 설계 플레이북 (3단 임계치 · 평가 무결성 · 부정행위 검수 · §10 기만·사보타주·샌드배깅 검증)
+    ├── reasoning_cot_safety_guide.md  # 소버린 AI를 위한 CoT 추론 안전 모니터링 & 가드레일 실전 가이드 (+ §6.7 알람 감소 이중 해석·이종 모니터·RL CoT 격리 CI)
+    ├── frontier_eval_playbook.md      # 프론티어 위험 평가 설계 플레이북 (Week 19 개정: §2.3 Control·CoT 상속 금지 · §11 사전 등록 Red Line & 스플라이스 검정)
     ├── korean_ai_constitution_guide.md# 한국형 인공지능 헌법 20조항 완결판, 인공지능기본법 엔지니어링 매핑 및 자모 정규화/RBRM 플레이북
-    ├── whitebox_monitoring_guide.md   # 화이트박스 감사 & 활성값 모니터링 실전 가이드 (프로브 운영 · 조향 규칙 · 모델 비교 감사 · 증거 등급)
+    ├── whitebox_monitoring_guide.md   # 화이트박스 감사 & 활성값 모니터링 실전 가이드 (+ §6.4 Control 회피·동일 계열 상관 실패 대응 3중 탈상관 경보)
     ├── agent_containment_guide.md     # 에이전트 봉쇄(Containment) 체크리스트 · 이그레스 역량 심사 · KISA 제로트러스트 매핑 가이드 (+ §9 동기식 실행 전 게이트·허니팟·이중 VM)
     ├── agentic_tool_guardrails_guide.md # 소버린 AI를 위한 도구 사용(Tool-Use) 및 자율 에이전트 격리·가드레일 실전 가이드 (OS/VM 샌드박스 · MITM 프록시 · CaMeL · 하드 승인 게이트)
     └── cost_efficient_safety_pipeline_guide.md # 소버린 AI를 위한 ~1% 오버헤드 캐스케이드 가드레일 · 자동 레드팀 · 3-Speed 핫픽스/재정렬 실전 가이드
