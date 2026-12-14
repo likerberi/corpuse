@@ -118,8 +118,10 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Inspect (오픈소스 평가 프레임워크, METR TH1.1도 채택)**: [https://inspect.aisi.org.uk/](https://inspect.aisi.org.uk/)
 
 ### 국내 평가 기관·체계
-- **인공지능안전연구소 (Korea AISI, 2024-11 출범, ETRI 산하)**: [https://www.aisi.re.kr/](https://www.aisi.re.kr/)
-- **금융보안원 금융 AI 안전성·신뢰성 평가 프레임워크 (2026-08 발표, 2027 본격 적용)**: [보도 (아시아경제)](https://www.asiae.co.kr/en/article/economic-general/2026081214055143616)
+- **인공지능안전연구소 (Korea AISI, 2024-11 출범, ETRI 산하)**: [https://www.aisi.re.kr/](https://www.aisi.re.kr/) — 국가 AI 위험 평가 프레임워크 · **「AI 안전 전망 보고서 제6호」** (`2026-12-10`, 2026년 8~10월 110건 분석: 사이버보안 3대 중심성 1위 · 에이전틱 AI 사이버보안 통합형 거버넌스)
+- **한국인터넷진흥원 (KISA)**: [https://www.kisa.or.kr/](https://www.kisa.or.kr/) — **「에이전틱 AI 제로트러스트 안내서」** (`2026-11-06`: 자율 행위 지점별 검증 · 4단계 성숙도 · 고위험 HITL) · **「AI 보안 레드티밍 가이드」** (`2026-07`) · **「운영 기술(OT) 환경의 제로트러스트 적용 안내서」** (`2025-12`)
+- **금융보안원 (FSEC) 「금융 AI 안전성·신뢰성 평가 프레임워크」 (`2026-08` 발표 · 하반기 시범 검증)**: [https://www.fsec.or.kr/](https://www.fsec.or.kr/) · [영문 보도 (아시아경제)](https://www.asiae.co.kr/en/article/economic-general/2026081214055143616) — 신뢰성 4영역(모델 성능·데이터 품질·공정성/편향·설명가능성) + 안전성 6영역(AI 특화 보안위협·공격 탐지/대응·자산 보호·외부 검증·기존 보안관리 확장·운영 관리체계) 10대 핵심 기준
+- **대한민국 국가법령정보센터 — 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」(제48조)**: [법령 원문](https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률) — `K-Defender` 프로젝트별 서면 인가 범위(`Scope Manifest`) 및 네트워크 CIDR 바인딩 법적 근거
 
 ### 기타
 - **US AI Safety Institute (NIST)**: [https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute](https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute)
@@ -213,8 +215,8 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
 - **Towards Evaluations-Based Safety Cases for AI Scheming** (Balesni, Hobbhahn, Lindner, Meinke, Korbak 외, Apollo · UK AISI · METR · Redwood · UC Berkeley, 2024): [arXiv:2411.03336](https://arxiv.org/abs/2411.03336) — 스케이밍 무능력·피해 무능력·피해 통제 3대 실증 안전 논증과 미해결 전제 조건 규명
 - **NIST AI 100-1 — Artificial Intelligence Risk Management Framework (AI RMF 1.0)** (Tabassi / NIST, 2023): [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1) — `Govern · Map · Measure · Manage` 4대 핵심 위험관리 기능 표준
 - **NIST AI 600-1 — Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile** (NIST, 2024): [https://doi.org/10.6028/NIST.AI.600-1](https://doi.org/10.6028/NIST.AI.600-1) — 생성형 파운데이션 모델 특화 12대 위험 및 생애주기 완화 액션 프로파일
-- **본 저장소(`corpuse/resources/`) 자체 제작 실전 플레이북 10종 색인**:
-  - 종합 마스터 문서: [`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md) (Week 16)
+- **본 저장소(`corpuse/resources/`) 자체 제작 실전 플레이북 10종 색인 (`v2.0` 전수 동기화 완료)**:
+  - 종합 마스터 문서: [`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md) (**`v2.0`**, Week 16 `v1.0` 제정 · **Week 20 `v2.0` 최종 확정**)
   - 거버넌스·평가·런북: [`lightweight_rsp_blueprint.md`](lightweight_rsp_blueprint.md) · [`frontier_eval_playbook.md`](frontier_eval_playbook.md) · [`incident_runbook.md`](incident_runbook.md)
   - 정렬·추론·화이트박스: [`korean_ai_constitution_guide.md`](korean_ai_constitution_guide.md) · [`reasoning_cot_safety_guide.md`](reasoning_cot_safety_guide.md) · [`whitebox_monitoring_guide.md`](whitebox_monitoring_guide.md)
   - 에이전트 봉쇄·경량 서빙: [`agent_containment_guide.md`](agent_containment_guide.md) · [`agentic_tool_guardrails_guide.md`](agentic_tool_guardrails_guide.md) · [`cost_efficient_safety_pipeline_guide.md`](cost_efficient_safety_pipeline_guide.md)
@@ -235,6 +237,9 @@ AI 안전 분야 3대 프론티어 연구소(Anthropic, OpenAI, Google DeepMind)
   - **LinuxArena: A Control Setting for AI Agents in Live Production Software Environments** (Tracy, Shlegeris, Bhatt 외, Redwood Research & EquiStamp, 2026-04): [arXiv:2604.15384](https://arxiv.org/abs/2604.15384) · [사이트](https://www.linuxarena.ai/) · [논문 코드](https://github.com/redwoodresearch/linuxarena-paper) · [`control-tower`](https://github.com/linuxarena/control-tower)
   - **OpenAI Model Misalignment Reporting Framework & Reports** (2026-09~): [https://alignment.openai.com/misalignment-reports/](https://alignment.openai.com/misalignment-reports/) — 내부 배포 오정렬 사건 공개 포털(`GPT-6 Astra` 안전연구 은밀 저성능 등)
   - **3사 1차 시스템 카드 내 Control·상속 핵심 절 (상세 링크는 위 §2~§4 참조)**: `Gemini 4 Argon SR` (§3.1 · §3.4 · §3.5 · §3.7) · `Carbon SR` (§3.1.1 · §3.4) · `Hydrogen SR` (§3.1.1 · §3.4) · `Neon SR` (§3.1.1 · §3.3) | `GPT-6.2 SC` (§1.2 · §2.2.1.3 · §4.1.6–4.2, UK AISI 상관 실패 `19%→51%` & `NCRI 171`) | `Claude Fable/Mythos 5.2 SC` (§6.2.1 · §6.6.3–6.6.4, `WMDP` 유도 샌드배깅 최초 `24%` 은폐 & RL 적대 유도)
+- **Phase 5 총정리 · 국내 3대 기관 실무 연동 & `Blueprint v2.0` 확정 (Week 20)**:
+  - 국내 공식 체계(상세 링크는 위 §5 국내 평가 기관·체계 참조): **Korea AISI 「AI 안전 전망 보고서 제6호」** (`2026-12-10`) · **KISA 「에이전틱 AI 제로트러스트 안내서」** (`2026-11-06`) & 「AI 보안 레드티밍 가이드」(`2026-07`) · **금융보안원 「금융 AI 안전성·신뢰성 평가 프레임워크」** (`2026-08`, 10대 기준) · 「인공지능기본법」 · 「정보통신망법」 제48조
+  - 최종 확정 마스터 표준: [`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md) (**`v2.0`**) · [Week 20 최종 종합 리뷰](../reviews/week-20/review_week20.md)
 
 ---
 

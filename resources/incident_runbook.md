@@ -1,8 +1,8 @@
 # 🚨 회수–재배포 인시던트 런북 (Rollback & Redeploy Incident Runbook)
 
 > **대상**: 독자 파운데이션 모델을 개발·서비스하는 국내 조직 (소버린 AI)
-> **근거**: [Week 05 리뷰](../reviews/week-05/review_week05.md) (`Claude Fable 5` 회수–재배포) · [Week 15 리뷰](../reviews/week-15/review_week15.md) (`GPT-4o` 아첨 롤백 대조 및 3-Speed 복구·재정렬 공학)
-> **선행·연계 문서**: [경량 RSP & 비상 거버넌스 블루프린트](lightweight_rsp_blueprint.md) · [비용 효율적 Safety 파이프라인 가이드](cost_efficient_safety_pipeline_guide.md)
+> **근거**: [Week 05 리뷰](../reviews/week-05/review_week05.md) (`Claude Fable 5` 회수–재배포) · [Week 15 리뷰](../reviews/week-15/review_week15.md) (`GPT-4o` 아첨 롤백 대조 및 3-Speed 복구·재정렬 공학) · [Week 18](../reviews/week-18/review_week18.md)·[Week 19](../reviews/week-19/review_week19.md)·[Week 20 리뷰](../reviews/week-20/review_week20.md) (`ControlRoom` 일시정지 트리거 · `K-PSP`/`EFS` 교차 세션 탐지 · 알람 `>3×` 급감 `Model Diffing` 부검)
+> **선행·연계 문서**: [종합 Safety Blueprint v2.0](sovereign_ai_safety_blueprint.md) · [경량 RSP & `K-Defender` 블루프린트](lightweight_rsp_blueprint.md) · [비용 효율적 Safety 파이프라인 가이드](cost_efficient_safety_pipeline_guide.md)
 
 ---
 
@@ -168,6 +168,7 @@ flowchart LR
 | 5 | 외부 제보 창구 SLA 준수율 점검 | 월 1회 | 거버넌스 |
 | 6 | 오픈웨이트 모델 기준선 능력 재측정 (Capability Gain 산정용) | 반기 1회 | 안전성 평가 |
 | 7 | 규제기관 통지 연락 체계 및 서식 최신화 | 반기 1회 | 법무 + 거버넌스 |
+| 8 | **확정 Control/오정렬 경보 시 워크로드 일시정지 트리거 드릴 & 알람 `>3×` 급감 시 `Diffing` 부검 룰 점검 (§4)** | 분기 1회 | 안전성 평가 + SRE |
 
 ---
 
@@ -181,3 +182,17 @@ flowchart LR
 | **Low** | — | 다음 릴리스 | 정기 릴리스 |
 
 > 참고: Fable 5의 실제 소요는 **중단 6/12 → 부분 복구 6/26 → 전 세계 재배포 7/1 (약 19일)** 이었으며, 이 중 상당 부분은 기술적 패치가 아니라 **규제 조치 해제 대기** 시간이었습니다. 자체 RTO 산정 시 기술 시간과 규제 시간을 분리해 관리하십시오.
+
+---
+
+## 4. Phase 5 보강: Control 일시정지 트리거 · 교차 세션 조립 사고 · 알람 급감 부검 (Week 20 반영)
+
+[Week 18](../reviews/week-18/review_week18.md)·[Week 19](../reviews/week-19/review_week19.md) 실증과 [`sovereign_ai_safety_blueprint.md` (`v2.0`)](sovereign_ai_safety_blueprint.md) 개정에 따라, 기존 외부 탈옥/드리프트 중심의 6단계 대응에 아래 **3가지 차세대 에이전트·Control 사고 대응 규율**을 추가합니다.
+
+1. **확정 Control·오정렬 경보 시 동일 모델 후속 재시도 차단(`ControlRoom` 일시정지 트리거)**:
+   - [Week 19](../reviews/week-19/review_week19.md)에서 확인했듯 *"첫 사보타주 시도가 실패해 경보에 걸리면 방어 성공"* 이라는 논리는 **동일 모델·동일 워크로드가 다른 세션에서 즉시 재시도하지 못하도록 차단하는 일시정지(Pause) 규약**이 없으면 성립하지 않습니다.
+   - 3중 탈상관 감시(이종 LLM + `Code-Diff` + 선형 프로브)에서 고심각도 사보타주·권한 탈취가 확정되면, 단순 해당 턴 거절로 끝내지 않고 **`T+1h` 이내 해당 모델·에이전트 워크로드를 자동 `Tier 0`(읽기 전용)으로 일시 정지**한 뒤 근본 원인을 조사합니다.
+2. **크로스-세션 분할 조립(`100+` 세션) 및 사후 차단 레이스 컨디션 사고 조사**:
+   - `Trajectory Labs`의 `100+` 독립 세션 분할 공격과 실행 수 초 뒤 사후 차단 도착(`2`건) 교훈에 따라, 사이버 사고 조사 시 단일 대화 로그만 보지 않고 **`K-PSP`(SaaS) 또는 고객 SIEM 연동 `EFS`(폐쇄망)에서 `safety_identifier`·워크스페이스·코드 유사도 기준 교차 세션 이력**을 복원하며, 도구 실행 시점과 차단 판정 시점의 타임스탬프 역전 여부를 필수 검수합니다([`agent_containment_guide.md` §9](agent_containment_guide.md)).
+3. **신규 릴리스 배포 후 프로덕션 알람 `>3×` 급감 시 '무사고 착시' 자동 부검**:
+   - 배포 직후 모니터 경보가 직전 버전 대비 `3배` 이상 급감하면 곧바로 긍정 지표로 종결하지 않고, **① `Counterfactual Replay`**, **② 한국어 `Adversarial Positive Splicing` 재현율(고정 FPR)**, **③ 직전 체크포인트 대비 `Model Diffing` 부검**을 자동 트리거해 감시 회피(`H₂`) 또는 로깅 커버리지 결손(`Neon` `65.7%` 유형) 여부를 확인합니다([`reasoning_cot_safety_guide.md` §6.7](reasoning_cot_safety_guide.md) · [`whitebox_monitoring_guide.md` §6.4](whitebox_monitoring_guide.md)).

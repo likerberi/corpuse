@@ -10,7 +10,7 @@ Anthropic의 RSP(ASL 체계, 현행 v3), OpenAI의 Preparedness Framework(현행
 
 본 블루프린트는 **프론티어 랩의 핵심 안전 원리(조건부 공약, 배포/보안 2축 분리, 위험 스코어카드)를 100% 수용하면서도, 국내 리소스 환경과 법제도(「인공지능기본법」 제31~34조, 개인정보보호법)에 최적화된 '한국형 경량 RSP(Lightweight Sovereign RSP)' 거버넌스 요약본**을 제공합니다.
 
-> 🔗 **전 생애주기(P0~P5) 엔지니어링 통합본 안내 (Week 16 완결)**: 본 문서를 포함해 16주 전 과정의 9대 가이드를 하나로 통합한 아키텍처·Safety Case·30대 배포 승인 체크리스트는 **[`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md)** 를 참조하십시오.
+> 🔗 **전 생애주기(P0~P5) 엔지니어링 통합본 안내 (`v2.0` 확정, Week 20 완결)**: 본 문서를 포함해 20주 전 과정의 9대 가이드를 하나로 통합한 멀티모델 안전 아키텍처·Safety Case·`K-Defender`·30대 배포 승인 체크리스트 `v2.0`은 **[`sovereign_ai_safety_blueprint.md`](sovereign_ai_safety_blueprint.md)** 를 참조하십시오.
 
 ---
 

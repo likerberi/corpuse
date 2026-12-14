@@ -1,6 +1,6 @@
 # 20주 세부 커리큘럼 및 주차별 리딩 리스트 (Season 1 완결 + Phase 5 심화 확장)
 
-> 매주 진행하는 상세 학습 계획표입니다. Season 1(Week 01~16)에서는 2026년 여름 세대 프론티어 모델(`Claude 5`, `GPT-5.6`, `Gemini 3.7/3.8`)과 국내외 거버넌스를 집대성했으며, **Phase 5(Week 17~20)** 에서는 2026년 가을 차세대 에이전트·사이버 모델(`Gemini 4 Carbon/Neon/Hydrogen`, `Claude Opus 5.5/Fable 5.2`, `GPT-6 Astra/Sol/Luna`)의 최신 보안 실증을 반영해 `Safety Blueprint v2.0`으로 고도화합니다.
+> 매주 진행하는 상세 학습 계획표입니다. Season 1(Week 01~16)에서는 2026년 여름 세대 프론티어 모델(`Claude 5`, `GPT-5.6`, `Gemini 3.7/3.8`)과 국내외 거버넌스를 집대성했으며, **Phase 5(Week 17~20, 완결)** 에서는 2026년 가을 차세대 에이전트·사이버 모델(`Gemini 4 Argon/Carbon/Neon/Hydrogen`, `Claude Opus 5.5/Fable 5.2/Mythos 5.2`, `GPT-6 Astra/Sol/Luna/Cyber/6.2`)의 최신 보안 실증과 국내 3대 공식 기준(Korea AISI · KISA · 금융보안원)을 통합해 **`Safety Blueprint v2.0`** 을 최종 확정했습니다.
 
 ---
 
@@ -27,7 +27,7 @@
 | **Week 17** | Track 5 (Next-Gen IPI) | `Gemini 4 Neon·Hydrogen` 경량 실행기 설계와 Gray Swan IPI `0.0%` 해부 | `Gemini 4` Model Cards & Safety Reports (`Carbon 94p`·`Hydrogen 78p`), `Opus 5.5 SC`, `GPT-6 Luna` | 🔵 실전 |
 | **Week 18** | Track 5 (Cyber & Dual-Track) | 공세·방어 사이버 벤치마크 분화 & 3사 '검증된 방어자' 접근 거버넌스 | `Fable/Mythos 5.2 SC (264p)` · `CVP` · `Claude Security`, `GPT-6 Astra/6.2/Cyber` · `Daybreak/PSP`, `Gemini 4 Neon SR (74p)` · `Fairwind` · `CodeMender`, `CWE-bench v2` (`arXiv:2610.17020`), `WebExploitBench` | 🔴 중고급 |
 | **Week 19** | Track 5 (Control & Inheritance) | 평가 상속(`MCC`)의 함정과 Control 감시가능성 재검증 | `Gemini 4 Argon (217p)·Carbon (94p)·Hydrogen (78p)·Neon (74p)`, `GDM AI Control Roadmap (arXiv:2607.13087)`, Redwood Research 비판문 (`2026-11-16`), `LinuxArena (arXiv:2604.15384)`, `GPT-6.2 SC` · `Fable 5.2 SC` Control 절 | 🔴 고급 |
-| **Week 20** | Track 5 (Synthesis v2.0) | Phase 5 총정리 & '한국형 독자 모델 AI Safety Blueprint v2.0' 개정 | 오케스트레이터-실행기 안전 스택, SUT 비교 규율, `K-Defender` 예외 트랙 및 30대 게이트 `v2.0` | 🔵 실전 |
+| **Week 20** | Track 5 (Synthesis v2.0) | Phase 5 총정리 & '한국형 독자 모델 AI Safety Blueprint `v2.0`' 확정 | 오케스트레이터–실행기 안전 스택, SUT 이중 경계 규격, `K-Defender`, Control 상속 금지, 국내 3대 기관(Korea AISI·KISA·금융보안원) 연동 & 30대 게이트 `v2.0` | 🔵 실전 |
 
 ---
 
